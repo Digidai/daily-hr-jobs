@@ -1,14 +1,23 @@
 # Recruiting and Talent Acquisition
 
-Open HR jobs in this category: 33. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 42. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-cogency-global-inc-4502671676)<br><sub>$85k-$100k/yr</sub> | Cogency Global Inc. | Charleston County, South Carolina, United States | Full-time | Dec 30 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-day-zimmermann-4490931062) | Day &amp; Zimmermann | United States | Full-time | Dec 30 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-afry-4499252024) | AFRY | Vantaa, Uusimaa, Finland | Full-time | Dec 29 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-elanco-4500364053) | Elanco | Indianapolis, Indiana, United States | Full-time | Dec 29 |
-| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-fluidstack-4429633303)<br><sub>$157k-$209k/yr</sub> | Fluidstack | New York, United States | Full-time | Dec 29 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-fluidstack-4429633303)<br><sub>$157k-$209k/yr</sub> | Fluidstack | New York, United States <sub>+1 more</sub> | Full-time | Dec 29 |
+| [Talent Acquisition Sourcer](https://www.linkedin.com/jobs/view/talent-acquisition-sourcer-at-iss-facility-services-belgium-luxembourg-4496133593) | ISS Facility Services Belgium &amp; Luxembourg | Flemish Brabant, Belgium | Full-time | Dec 29 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-johnson-controls-4445039152) | Johnson Controls | Sydney, New South Wales, Australia | Full-time | Dec 29 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-manpowergroup-talent-solutions-4505599083) | ManpowerGroup Talent Solutions | Warsaw, Poland | Full-time | Dec 29 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-marcus-millichap-4464825423) | Marcus &amp; Millichap | Fort Lauderdale, Florida, United States | Full-time | Dec 29 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-pitney-bowes-4505589694) | Pitney Bowes | Shelton, Connecticut, United States | Full-time | Dec 29 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-solantis-4495170287) | Solantis | Marseille, France | Full-time | Dec 29 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-torentify-4507060091) | Torentify | United States | Full-time | Dec 29 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-abb-4506677350) | ABB | Oslo, Norway | Full-time | Dec 28 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-astelia-4506802111) | Astelia | New York, United States | Full-time | Dec 28 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-danfoss-4499257025) | Danfoss | Ljubljana, Slovenia | Full-time | Dec 28 |

@@ -1,21 +1,30 @@
 # Employee Relations and Experience
 
-Open HR jobs in this category: 32. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 41. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Employee Relations Partner](https://www.linkedin.com/jobs/view/employee-relations-partner-at-cls-health-4507314113) | CLS Health | Webster, Texas, United States | Full-time | Dec 30 |
+| [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-grant-thornton-uk-4497453938) | Grant Thornton UK | Leeds, England, United Kingdom <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Director, Employee and Labor Relations](https://www.linkedin.com/jobs/view/director-employee-and-labor-relations-at-healthpartners-4507533603) | HealthPartners | Saint Paul, Minnesota, United States | Full-time | Dec 30 |
+| [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-james-andrews-recruitment-solutions-ltd-4499128829)<br><sub>£50k-£60k/yr</sub> | James Andrews Recruitment Solutions Ltd | Nottinghamshire, England, United Kingdom | Full-time | Dec 30 |
 | [Employee Relations Specialist](https://www.linkedin.com/jobs/view/employee-relations-specialist-at-kforce-inc-4500018677)<br><sub>$85k-$90k/yr</sub> | Kforce Inc | St Louis, Missouri, United States | Full-time | Dec 30 |
+| [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-markel-4496829066) | Markel | Richmond, Virginia, United States | Full-time | Dec 30 |
 | [Global Employee Experience &amp; Engagement Practice Leader](https://www.linkedin.com/jobs/view/global-employee-experience-engagement-practice-leader-at-marsh-4491554293) | Marsh | New York, United States | Full-time | Dec 30 |
+| [Labor Relations Analyst](https://www.linkedin.com/jobs/view/labor-relations-analyst-at-michels-corporation-4490698928) | Michels Corporation | Lomira, Wisconsin, United States | Full-time | Dec 30 |
 | [Employee &amp; Labor Relations Manager (Per Diem)](https://www.linkedin.com/jobs/view/employee-labor-relations-manager-per-diem-at-montefiore-health-system-4507518152) | Montefiore Health System | Bronx, New York, United States | Full-time | Dec 30 |
 | [Brazil Digital Workplace &amp; Employee Technology Experience Director](https://www.linkedin.com/jobs/view/brazil-digital-workplace-employee-technology-experience-director-at-serasa-experian-4500078345) | Serasa Experian | São Paulo, Brazil | Full-time | Dec 30 |
 | [Employee Relations &amp; Experience Advisor](https://www.linkedin.com/jobs/view/employee-relations-experience-advisor-at-teneo-4491598274) | Teneo | London, United Kingdom | Full-time | Dec 30 |
 | [Employee Relations](https://www.linkedin.com/jobs/view/employee-relations-at-tiaa-4483638017) | TIAA | Pune, Maharashtra, India | Full-time | Dec 30 |
+| [Employee Relations Specialist](https://www.linkedin.com/jobs/view/employee-relations-specialist-at-vertiv-4484039638) | Vertiv | Burnfoot, County Donegal, Ireland | Full-time | Dec 30 |
 | [Director, Employee/Labor Relations &amp; Leaves](https://www.linkedin.com/jobs/view/director-employee-labor-relations-leaves-at-yuhaaviatam-of-san-manuel-nation-4463884447) | Yuhaaviatam of San Manuel Nation | Highland, California, United States | Full-time | Dec 30 |
 | [Sr Director, Inclusion &amp; Diversity](https://www.linkedin.com/jobs/view/sr-director-inclusion-diversity-at-gilead-sciences-4480238764) | Gilead Sciences | San Francisco, California, United States | Full-time | Dec 29 |
+| [Employee Relations Specialist](https://www.linkedin.com/jobs/view/employee-relations-specialist-at-lhh-4505958309)<br><sub>$30-$40/hr</sub> | LHH | New York City, New York, United States | Temporary | Dec 29 |
+| [Employee Relations Advisor](https://www.linkedin.com/jobs/view/employee-relations-advisor-at-navantia-uk-4505020223) | Navantia UK | Belfast, Northern Ireland, United Kingdom | Full-time | Dec 29 |
 | [Diversity &amp; Inclusion Specialist 3](https://www.linkedin.com/jobs/view/diversity-inclusion-specialist-3-at-new-york-state-department-of-civil-service-4506886085)<br><sub>$108.5k-$137.2k/yr</sub> | New York State Department of Civil Service | Albany, New York, United States | Full-time | Dec 29 |
+| [Employee Engagement Officer](https://www.linkedin.com/jobs/view/employee-engagement-officer-at-pj-lhuillier-group-of-companies-4499243766) | PJ Lhuillier Group of Companies | Makati, National Capital Region, Philippines | Full-time | Dec 29 |
 | [HR SPECIALIST (LABOR RELATIONS/EMPLOYEE RELATIONS).](https://www.linkedin.com/jobs/view/hr-specialist-labor-relations-employee-relations-at-u-s-pacific-fleet-4507036204) | U.S. Pacific Fleet | Pearl Harbor, Hawaii, United States | Full-time | Dec 29 |
 | [Manager, Employee Relations](https://www.linkedin.com/jobs/view/manager-employee-relations-at-ford-motor-company-4498905007) | Ford Motor Company | Dearborn, Michigan, United States | Full-time | Dec 28 |
 | [Labor and Employee Relations Specialist – CHS](https://www.linkedin.com/jobs/view/labor-and-employee-relations-specialist-%E2%80%93-chs-at-nyc-health-%2B-hospitals-4466469600)<br><sub>$114k/yr</sub> | NYC Health + Hospitals | New York, United States | Full-time | Dec 28 |

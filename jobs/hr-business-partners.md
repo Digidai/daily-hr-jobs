@@ -1,16 +1,25 @@
 # HR Business Partners
 
-Open HR jobs in this category: 28. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 37. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
 | [HR - Human Resources Business Partner West](https://www.linkedin.com/jobs/view/hr-human-resources-business-partner-west-at-archwell-health-4499863021) | ArchWell Health | Denver, Colorado, United States <sub>+3 more</sub> | Full-time | Dec 30 |
+| [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-believe-4499311887) | Believe | Paris, Île-de-France, France | Full-time | Dec 30 |
+| [Human Resources Business Partner (HRBP)](https://www.linkedin.com/jobs/view/human-resources-business-partner-hrbp-at-cirtec-medical-4500200500) | Cirtec Medical | Brooklyn Park, Minnesota, United States | Full-time | Dec 30 |
+| [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-clio-4499014087) | Clio | Calgary, Alberta, Canada <sub>+1 more</sub> | Full-time | Dec 30 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-lyft-4499485034) | Lyft | Toronto, Ontario, Canada | Full-time | Dec 30 |
+| [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-pib-group-4505184733) | PIB Group | London, England, United Kingdom | Full-time | Dec 30 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-picnic-technologies-4499877002) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
+| [People Business Partner - Tech](https://www.linkedin.com/jobs/view/people-business-partner-tech-at-picnic-technologies-4499870136) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
+| [People &amp; Culture Business Partner](https://www.linkedin.com/jobs/view/people-culture-business-partner-at-wilmar-sugar-australia-limited-4500229193) | Wilmar Sugar Australia Limited | Sarina, Queensland, Australia | Full-time | Dec 30 |
+| [People Service Business Partner](https://www.linkedin.com/jobs/view/people-service-business-partner-at-wrightington-wigan-and-leigh-nhs-foundation-trust-4507386020) | Wrightington, Wigan and Leigh NHS Foundation Trust | Wigan, England, United Kingdom | Full-time | Dec 30 |
+| [People Business Partner - NTB](https://www.linkedin.com/jobs/view/people-business-partner-ntb-at-a-p-moller-maersk-4490900661) | A.P. Moller - Maersk | Bremerhaven, Bremen, Germany | Full-time | Dec 29 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-bitvavo-4499241773) | Bitvavo | Amsterdam, North Holland, Netherlands | Full-time | Dec 29 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-flash-4496846887) | Flash | Austin, Texas, United States | Full-time | Dec 29 |
+| [Operations, People &amp; Business Partner](https://www.linkedin.com/jobs/view/operations-people-business-partner-at-lxd-4506878376) | LXD | Algeria | Contract | Dec 29 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-onestream-software-4506867195) | OneStream Software | United States | Full-time | Dec 29 |
 | [People Team Business Partner](https://www.linkedin.com/jobs/view/people-team-business-partner-at-pcsi-professional-contract-services-inc-4494456226) | PCSI - Professional Contract Services, Inc | Austin, Texas, United States | Full-time | Dec 29 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-bolt-4473346498) | Bolt | Tallinn, Harju County, Estonia | Full-time | Dec 28 |

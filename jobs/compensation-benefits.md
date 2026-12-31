@@ -1,23 +1,32 @@
 # Compensation, Benefits and Payroll
 
-Open HR jobs in this category: 30. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 39. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
 | [Total Rewards Analyst](https://www.linkedin.com/jobs/view/total-rewards-analyst-at-accenture-in-india-4491703024) | Accenture in India | Bengaluru, Karnataka, India | Full-time | Dec 30 |
+| [Senior Total Rewards Partner](https://www.linkedin.com/jobs/view/senior-total-rewards-partner-at-airwallex-4490880486) | Airwallex | London, England, United Kingdom | Full-time | Dec 30 |
 | [Specialist Total Rewards](https://www.linkedin.com/jobs/view/specialist-total-rewards-at-audemars-piguet-4498487803) | Audemars Piguet | Le Brassus, Vaud, Switzerland | Full-time | Dec 30 |
 | [Total Rewards Specialist](https://www.linkedin.com/jobs/view/total-rewards-specialist-at-electrolux-group-4490298578) | Electrolux Group | Kraków, Małopolskie, Poland | Full-time | Dec 30 |
 | [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-epiroc-4483246025) | Epiroc | Mississauga, Ontario, Canada | Full-time | Dec 30 |
+| [Manager, Total Rewards](https://www.linkedin.com/jobs/view/manager-total-rewards-at-ford-motor-company-4490193421) | Ford Motor Company | Dearborn, Michigan, United States | Full-time | Dec 30 |
 | [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-forj-medical-4503794411) | Forj Medical | Saint Paul, Minnesota, United States | Full-time | Dec 30 |
+| [Total Rewards Portfolio Manager](https://www.linkedin.com/jobs/view/total-rewards-portfolio-manager-at-kenvue-4498642601) | Kenvue | Bogota, Capital District, Colombia <sub>+1 more</sub> | Full-time | Dec 30 |
+| [Global Total Rewards Manager](https://www.linkedin.com/jobs/view/global-total-rewards-manager-at-netcraft-4495282342) | Netcraft | London, England, United Kingdom | Full-time | Dec 30 |
 | [Manager, Total Rewards (Sr. Compensation Manager)](https://www.linkedin.com/jobs/view/manager-total-rewards-sr-compensation-manager-at-oriental-4507500264) | Oriental | San Juan, Puerto Rico | Full-time | Dec 30 |
+| [Global Total Rewards Manager](https://www.linkedin.com/jobs/view/global-total-rewards-manager-at-shift4-4491543573) | Shift4 | London, England, United Kingdom | Full-time | Dec 30 |
+| [Associate Manager, Total Rewards](https://www.linkedin.com/jobs/view/associate-manager-total-rewards-at-tng-digital-4507360136) | TNG Digital | Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia | Full-time | Dec 30 |
 | [Total Rewards and Compensation Manager (1364)](https://www.linkedin.com/jobs/view/total-rewards-and-compensation-manager-1364-at-watches-of-switzerland-group-plc-4475883999) | Watches of Switzerland Group PLC | Sunrise, Florida, United States | Full-time | Dec 30 |
 | [Total Rewards Specialist](https://www.linkedin.com/jobs/view/total-rewards-specialist-at-welltower%E2%84%A2-inc-nyse-well-4491520608) | Welltower™ Inc. (NYSE:WELL) | Frisco, Texas, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Total Rewards Partner](https://www.linkedin.com/jobs/view/total-rewards-partner-at-wrapbook-4499270876)<br><sub>$115k-$186k/yr</sub> | Wrapbook | United States | Full-time | Dec 30 |
+| [Vice President, Total Rewards](https://www.linkedin.com/jobs/view/vice-president-total-rewards-at-zendesk-4474411677) | Zendesk | Austin, Texas, United States | Full-time | Dec 30 |
 | [SVP, Total Rewards](https://www.linkedin.com/jobs/view/svp-total-rewards-at-booking-holdings-nasdaq-bkng-4456238026) | Booking Holdings (NASDAQ: BKNG) | New York, United States | Full-time | Dec 29 |
 | [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-isuite-4496662429)<br><sub>$110k-$145k/yr</sub> | iSuite | Granite City, Illinois, United States | Full-time | Dec 29 |
+| [Group Total Rewards Expert](https://www.linkedin.com/jobs/view/group-total-rewards-expert-at-lotus-bakeries-4485317295) | Lotus Bakeries | Kaprijke, Flemish Region, Belgium | Full-time | Dec 29 |
 | [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-pwc-singapore-4473887924) | PwC Singapore | Singapore | Full-time | Dec 29 |
+| [Senior Specialist Compensation, Benefits &amp; Payroll](https://www.linkedin.com/jobs/view/senior-specialist-compensation-benefits-payroll-at-sundus-4507020010) | Sundus | Abu Dhabi, United Arab Emirates | Full-time | Dec 29 |
 | [Vice President, Total Rewards, Executive Compensation](https://www.linkedin.com/jobs/view/vice-president-total-rewards-executive-compensation-at-mastercard-4472985373) | Mastercard | Purchase, New York, United States | Full-time | Dec 28 |
 | [Retirement Benefits Senior Specialist , Total Rewards](https://www.linkedin.com/jobs/view/retirement-benefits-senior-specialist-total-rewards-at-baylor-scott-white-health-4481704079) | Baylor Scott &amp; White Health | Dallas, Texas, United States | Full-time | Dec 27 |
 | [Manager, Total Rewards](https://www.linkedin.com/jobs/view/manager-total-rewards-at-deloitte-4473990511) | Deloitte | Toronto, Ontario, Canada | Full-time | Dec 27 |
