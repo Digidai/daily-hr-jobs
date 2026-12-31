@@ -1,0 +1,36 @@
+# HR Business Partners
+
+Open HR jobs in this category: 28. Newest first. Updated December 31, 2026.
+
+[Back to the full list](../README.md)
+
+| Role | Company | Location | Type | Posted |
+| --- | --- | --- | --- | --- |
+| [HR - Human Resources Business Partner West](https://www.linkedin.com/jobs/view/hr-human-resources-business-partner-west-at-archwell-health-4499863021) | ArchWell Health | Denver, Colorado, United States <sub>+3 more</sub> | Full-time | Dec 30 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-lyft-4499485034) | Lyft | Toronto, Ontario, Canada | Full-time | Dec 30 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-picnic-technologies-4499877002) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-bitvavo-4499241773) | Bitvavo | Amsterdam, North Holland, Netherlands | Full-time | Dec 29 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-flash-4496846887) | Flash | Austin, Texas, United States | Full-time | Dec 29 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-onestream-software-4506867195) | OneStream Software | United States | Full-time | Dec 29 |
+| [People Team Business Partner](https://www.linkedin.com/jobs/view/people-team-business-partner-at-pcsi-professional-contract-services-inc-4494456226) | PCSI - Professional Contract Services, Inc | Austin, Texas, United States | Full-time | Dec 29 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-bolt-4473346498) | Bolt | Tallinn, Harju County, Estonia | Full-time | Dec 28 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-lyl-people-4506643826) | LYL People | Stockholm, Sweden | Full-time | Dec 28 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-nmbrs-4506800082) | Nmbrs | Rotterdam, South Holland, Netherlands <sub>+2 more</sub> | Contract | Dec 28 |
+| [HR Business Partner (m/w/d) – People &amp; Culture](https://www.linkedin.com/jobs/view/hr-business-partner-m-w-d-%E2%80%93-people-culture-at-tekpoint-gmbh-4504740448) | Tekpoint GmbH | Niederzimmern, Thuringia, Germany | Full-time | Dec 28 |
+| [Senior Human Resources Executive \| HR Business Partner](https://www.linkedin.com/jobs/view/senior-human-resources-executive-hr-business-partner-at-vita-green-4506681799) | Vita Green | Hong Kong | Full-time | Dec 28 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-finquery-4491028146) | FinQuery | Atlanta, Georgia, United States | Full-time | Dec 27 |
+| [Werkstudent People &amp; Culture - HR Business Partner (m/w/d)](https://www.linkedin.com/jobs/view/werkstudent-people-culture-hr-business-partner-m-w-d-at-haspa-hamburger-sparkasse-4498595507) | Haspa \| Hamburger Sparkasse | Hamburg, Germany | Part-time | Dec 27 |
+| [People Operations Business Partner](https://www.linkedin.com/jobs/view/people-operations-business-partner-at-loop-4491012059) | Loop | Capelle aan den IJssel, South Holland, Netherlands | Full-time | Dec 27 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-millennium-4472318835) | Millennium | New York, United States | Full-time | Dec 27 |
+| [Associate People Business Partner](https://www.linkedin.com/jobs/view/associate-people-business-partner-at-two-chairs-4497555042) | Two Chairs | San Francisco, California, United States | Full-time | Dec 27 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-alma-4498177944) | Alma | Lille, Hauts-de-France, France | Full-time | Dec 26 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-fdb-first-databank-inc-4497522982) | FDB (First Databank, Inc.) | Carmel, Indiana, United States | Full-time | Dec 26 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-funnel-4504289952) | Funnel | Stockholm, Stockholm County, Sweden | Full-time | Dec 26 |
+| [Human Resources (HR) Business Partner](https://www.linkedin.com/jobs/view/human-resources-hr-business-partner-at-robert-half-4487266747)<br><sub>$43.54-$50.41/hr</sub> | Robert Half | Carson, California, United States | Temporary | Dec 26 |
+| [People Relations Business Partner, Human Resources](https://www.linkedin.com/jobs/view/people-relations-business-partner-human-resources-at-sutter-health-4497555251) | Sutter Health | Burlingame, California, United States | Full-time | Dec 26 |
+| [HR/People &amp; Culture Business Partner - fixed term contract](https://www.linkedin.com/jobs/view/hr-people-culture-business-partner-fixed-term-contract-at-awin-global-4495498850) | Awin Global | Milan, Lombardy, Italy | Full-time | Dec 25 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-probe-cx-4489078192) | Probe CX | Wollongong, New South Wales, Australia | Contract | Dec 25 |
+| [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-signal-hill-products-4504228362) | SIGNAL HILL PRODUCTS | Cape Town, Western Cape, South Africa | Full-time | Dec 25 |
+| [HR Business Partner (People, Safety &amp; Workplace Lead)](https://www.linkedin.com/jobs/view/hr-business-partner-people-safety-workplace-lead-at-cars24-australia-4504942889) | Cars24 Australia | Sydney, New South Wales, Australia | Full-time | Dec 24 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-edreams-odigeo-4462943634) | eDreams ODIGEO | Barcelona, Catalonia, Spain | Full-time | Dec 24 |
+| [People Business Partner (HR Business Partner, HRBP) - Pompano Beach, FL](https://www.linkedin.com/jobs/view/people-business-partner-hr-business-partner-hrbp-pompano-beach-fl-at-the-shade-store-4500305333) | The Shade Store | Pompano Beach, Florida, United States | Full-time | Dec 24 |

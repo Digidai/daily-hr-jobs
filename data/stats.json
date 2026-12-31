@@ -1,0 +1,69 @@
+{
+  "topic": "Daily HR Jobs",
+  "updated": "2026-12-31",
+  "latest_batch": "2026-12-31",
+  "open_roles": 240,
+  "added_in_latest_batch": 240,
+  "companies": 232,
+  "countries": 40,
+  "lookback_days": 7,
+  "retention_days": 14,
+  "categories": [
+    {
+      "slug": "hr-leadership",
+      "name": "HR Leadership",
+      "open_roles": 32,
+      "added_in_latest_batch": 32,
+      "market_postings": 1319
+    },
+    {
+      "slug": "recruiting",
+      "name": "Recruiting and Talent Acquisition",
+      "open_roles": 33,
+      "added_in_latest_batch": 33,
+      "market_postings": 4378
+    },
+    {
+      "slug": "hr-business-partners",
+      "name": "HR Business Partners",
+      "open_roles": 28,
+      "added_in_latest_batch": 28,
+      "market_postings": 1173
+    },
+    {
+      "slug": "people-operations",
+      "name": "People Operations and HRIS",
+      "open_roles": 28,
+      "added_in_latest_batch": 28,
+      "market_postings": 1501
+    },
+    {
+      "slug": "compensation-benefits",
+      "name": "Compensation, Benefits and Payroll",
+      "open_roles": 30,
+      "added_in_latest_batch": 30,
+      "market_postings": 3981
+    },
+    {
+      "slug": "learning-development",
+      "name": "Learning and Development",
+      "open_roles": 31,
+      "added_in_latest_batch": 31,
+      "market_postings": 1477
+    },
+    {
+      "slug": "employee-relations",
+      "name": "Employee Relations and Experience",
+      "open_roles": 32,
+      "added_in_latest_batch": 32,
+      "market_postings": 634
+    },
+    {
+      "slug": "hr-generalists",
+      "name": "HR Generalists and Managers",
+      "open_roles": 26,
+      "added_in_latest_batch": 26,
+      "market_postings": 4158
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+# Topic definition for Daily HR Jobs.
+#
+# This file is the only thing that differs between the sister projects, so a
+# fork can become a list for another kind of job by editing it.
+# Check it with:  python -m jobboard validate
+# Field names and operators: https://platform.metix.ai/docs/api/jobs
+
+[topic]
+name = "Daily HR Jobs"
+repo = "Digidai/daily-hr-jobs"
+noun = "HR jobs"
+tagline = "A list of HR, recruiting and people operations jobs from around the world, refreshed every day."
+readme_rows_per_category = 8
+
+[window]
+# Postings from the last N days are searched on every run.
+lookback_days = 2
+# A role leaves the list this many days after it was posted.
+retention_days = 14
+
+[budget]
+# One API Credit buys 25 ids from a search or 5 records from a detail call.
+page_size = 25
+max_pages = 2
+details_per_category = 10
+target_per_category = 7
+max_details_per_run = 80
+
+[quality]
+# At most this many roles per company in one run, and in the list overall.
+company_cap_per_run = 2
+company_cap_total = 6
+# A company that fills this many results in one run is left out of searches
+# for throttle_days, so one bulk poster cannot crowd out everyone else.
+throttle_threshold = 5
+throttle_days = 3
+# The title has to name an HR, recruiting or people function.
+title_require = '(?i)\b(hr|hrbp|hris|human resources|recruit\w*|talent|people|sourc(er|ing)|compensation|benefits|payroll|total rewards|learning|l&d|training|employee|labou?r|workforce|organi[sz]ational|chro|dei|diversity|onboarding|personnel|culture)\b'
+title_reject = '(?i)\b(sales|insurance|nurse|physician|driver|truck|warehouse|cdl)\b|talent (agent|booker)|\b(ai|data) (trainer|annotator)\b'
+exclude_companies = []
+
+# Categories are searched in this order and a role lands in the first one that
+# finds it, so narrower categories come first.
+
+[[category]]
+name = "HR Leadership"
+slug = "hr-leadership"
+title_any = [
+  "chief people officer",
+  "chief human resources officer",
+  "CHRO",
+  "head of people",
+  "head of HR",
+  "head of talent",
+  "VP people",
+  "VP human resources",
+  "vice president human resources",
+  "HR director",
+  "director human resources",
+  "director of people",
+]
+
+[[category]]
+name = "Recruiting and Talent Acquisition"
+slug = "recruiting"
+title_any = ["recruiter", "talent acquisition", "sourcer", "recruiting", "recruitment", "talent partner"]
+
+[[category]]
+name = "HR Business Partners"
+slug = "hr-business-partners"
+title_any = ["HR business partner", "HRBP", "people partner", "people business partner", "human resources business partner"]
+
+[[category]]
+name = "People Operations and HRIS"
+slug = "people-operations"
+title_any = ["people operations", "HR operations", "HRIS", "people analytics", "HR systems", "HR analyst", "human resources operations"]
+
+[[category]]
+name = "Compensation, Benefits and Payroll"
+slug = "compensation-benefits"
+title_any = ["compensation", "benefits", "payroll", "total rewards"]
+title_reject = '(?i)benefits? (advisor|consultant|counselor|representative|agent)|\bclaims?\b|\bbroker'
+
+[[category]]
+name = "Learning and Development"
+slug = "learning-development"
+title_any = ["learning and development", "learning development", "talent development", "organizational development", "L&D", "leadership development", "training manager"]
+
+[[category]]
+name = "Employee Relations and Experience"
+slug = "employee-relations"
+title_any = ["employee relations", "labor relations", "employee experience", "employee engagement", "diversity inclusion", "DEI", "workplace experience"]
+
+[[category]]
+name = "HR Generalists and Managers"
+slug = "hr-generalists"
+title_any = ["HR generalist", "HR manager", "human resources manager", "human resources generalist", "HR specialist", "HR coordinator", "HR assistant", "HR administrator", "human resources"]

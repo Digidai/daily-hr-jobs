@@ -1,0 +1,38 @@
+# Compensation, Benefits and Payroll
+
+Open HR jobs in this category: 30. Newest first. Updated December 31, 2026.
+
+[Back to the full list](../README.md)
+
+| Role | Company | Location | Type | Posted |
+| --- | --- | --- | --- | --- |
+| [Total Rewards Analyst](https://www.linkedin.com/jobs/view/total-rewards-analyst-at-accenture-in-india-4491703024) | Accenture in India | Bengaluru, Karnataka, India | Full-time | Dec 30 |
+| [Specialist Total Rewards](https://www.linkedin.com/jobs/view/specialist-total-rewards-at-audemars-piguet-4498487803) | Audemars Piguet | Le Brassus, Vaud, Switzerland | Full-time | Dec 30 |
+| [Total Rewards Specialist](https://www.linkedin.com/jobs/view/total-rewards-specialist-at-electrolux-group-4490298578) | Electrolux Group | Kraków, Małopolskie, Poland | Full-time | Dec 30 |
+| [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-epiroc-4483246025) | Epiroc | Mississauga, Ontario, Canada | Full-time | Dec 30 |
+| [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-forj-medical-4503794411) | Forj Medical | Saint Paul, Minnesota, United States | Full-time | Dec 30 |
+| [Manager, Total Rewards (Sr. Compensation Manager)](https://www.linkedin.com/jobs/view/manager-total-rewards-sr-compensation-manager-at-oriental-4507500264) | Oriental | San Juan, Puerto Rico | Full-time | Dec 30 |
+| [Total Rewards and Compensation Manager (1364)](https://www.linkedin.com/jobs/view/total-rewards-and-compensation-manager-1364-at-watches-of-switzerland-group-plc-4475883999) | Watches of Switzerland Group PLC | Sunrise, Florida, United States | Full-time | Dec 30 |
+| [Total Rewards Specialist](https://www.linkedin.com/jobs/view/total-rewards-specialist-at-welltower%E2%84%A2-inc-nyse-well-4491520608) | Welltower™ Inc. (NYSE:WELL) | Frisco, Texas, United States <sub>+1 more</sub> | Full-time | Dec 30 |
+| [Total Rewards Partner](https://www.linkedin.com/jobs/view/total-rewards-partner-at-wrapbook-4499270876)<br><sub>$115k-$186k/yr</sub> | Wrapbook | United States | Full-time | Dec 30 |
+| [SVP, Total Rewards](https://www.linkedin.com/jobs/view/svp-total-rewards-at-booking-holdings-nasdaq-bkng-4456238026) | Booking Holdings (NASDAQ: BKNG) | New York, United States | Full-time | Dec 29 |
+| [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-isuite-4496662429)<br><sub>$110k-$145k/yr</sub> | iSuite | Granite City, Illinois, United States | Full-time | Dec 29 |
+| [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-pwc-singapore-4473887924) | PwC Singapore | Singapore | Full-time | Dec 29 |
+| [Vice President, Total Rewards, Executive Compensation](https://www.linkedin.com/jobs/view/vice-president-total-rewards-executive-compensation-at-mastercard-4472985373) | Mastercard | Purchase, New York, United States | Full-time | Dec 28 |
+| [Retirement Benefits Senior Specialist , Total Rewards](https://www.linkedin.com/jobs/view/retirement-benefits-senior-specialist-total-rewards-at-baylor-scott-white-health-4481704079) | Baylor Scott &amp; White Health | Dallas, Texas, United States | Full-time | Dec 27 |
+| [Manager, Total Rewards](https://www.linkedin.com/jobs/view/manager-total-rewards-at-deloitte-4473990511) | Deloitte | Toronto, Ontario, Canada | Full-time | Dec 27 |
+| [Human Capital - Total Rewards: Compensation Manager](https://www.linkedin.com/jobs/view/human-capital-total-rewards-compensation-manager-at-kkr-4488585319) | KKR | Boston, New York, United States | Full-time | Dec 27 |
+| [Director, Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-paradies-lagard%C3%A8re-4480074559) | Paradies Lagardère | Atlanta, United States | Full-time | Dec 27 |
+| [Total Rewards Analyst](https://www.linkedin.com/jobs/view/total-rewards-analyst-at-equinox-gold-corp-4505217601) | Equinox Gold Corp. | Vancouver, British Columbia, Canada | Full-time | Dec 25 |
+| [Manager, Total Rewards](https://www.linkedin.com/jobs/view/manager-total-rewards-at-investment-management-corporation-of-ontario-imco-4490957415) | Investment Management Corporation of Ontario (IMCO) | Toronto, Ontario, Canada | Full-time | Dec 25 |
+| [Director Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-listo-global-4505220162) | Listo Global | United States | Full-time | Dec 25 |
+| [Lead, Total Rewards](https://www.linkedin.com/jobs/view/lead-total-rewards-at-canada-s-drug-agency-4504688588) | Canada's Drug Agency | Ottawa, Ontario, Canada | Full-time | Dec 24 |
+| [Director, Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-chainalysis-4489134953) | Chainalysis | New York, United States | Full-time | Dec 24 |
+| [Director, Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-d-matrix-4497210018) | d-Matrix | San Francisco, California, United States | Full-time | Dec 24 |
+| [Assistant Manager-Benefits-Total Rewards](https://www.linkedin.com/jobs/view/assistant-manager-benefits-total-rewards-at-ey-4504984049) | EY | Bengaluru, Karnataka, India | Full-time | Dec 24 |
+| [Manager, Total Rewards](https://www.linkedin.com/jobs/view/manager-total-rewards-at-ingredion-incorporated-4496649853) | Ingredion Incorporated | Guadalajara, Mexico | Full-time | Dec 24 |
+| [Total Rewards Specialist](https://www.linkedin.com/jobs/view/total-rewards-specialist-at-irving-oil-4455323604) | Irving Oil | Saint John, New Brunswick, Canada | Full-time | Dec 24 |
+| [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-prodriven-global-brands-4505962905) | ProDriven Global Brands | Charlotte, North Carolina, United States | Full-time | Dec 24 |
+| [Total Rewards - Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-promaynov-advisory-services-pvt-ltd-4506113617) | Promaynov Advisory Services Pvt. Ltd | Mumbai, India | Full-time | Dec 24 |
+| [Total Rewards Lead](https://www.linkedin.com/jobs/view/total-rewards-lead-at-ridgeline-4487847055) | Ridgeline | Reno, Nevada, United States <sub>+1 more</sub> | Full-time | Dec 24 |
+| [Total Rewards Director](https://www.linkedin.com/jobs/view/total-rewards-director-at-wallick-4503294484) | Wallick | New Albany, Ohio, United States | Full-time | Dec 24 |
