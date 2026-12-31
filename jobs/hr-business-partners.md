@@ -1,6 +1,6 @@
 # HR Business Partners
 
-Open HR jobs in this category: 37. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 47. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
@@ -10,10 +10,19 @@ Open HR jobs in this category: 37. Newest first. Updated December 31, 2026.
 | [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-believe-4499311887) | Believe | Paris, Île-de-France, France | Full-time | Dec 30 |
 | [Human Resources Business Partner (HRBP)](https://www.linkedin.com/jobs/view/human-resources-business-partner-hrbp-at-cirtec-medical-4500200500) | Cirtec Medical | Brooklyn Park, Minnesota, United States | Full-time | Dec 30 |
 | [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-clio-4499014087) | Clio | Calgary, Alberta, Canada <sub>+1 more</sub> | Full-time | Dec 30 |
+| [People &amp; Culture Business Partner \| Hotel Free West](https://www.linkedin.com/jobs/view/people-culture-business-partner-hotel-free-west-at-columbia-hospitality-4492851104) | Columbia Hospitality | Big Sky, Montana, United States | Full-time | Dec 30 |
+| [Human Resources Business Partner](https://www.linkedin.com/jobs/view/human-resources-business-partner-at-derby-city-gaming-hotel-4483245308) | Derby City Gaming &amp; Hotel | Louisville, Kentucky, United States | Full-time | Dec 30 |
+| [People Business Partner - Prime 100](https://www.linkedin.com/jobs/view/people-business-partner-prime-100-at-hill-s-pet-nutrition-4497431245) | Hill's Pet Nutrition | Melbourne, Victoria, Australia | Full-time | Dec 30 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-lyft-4499485034) | Lyft | Toronto, Ontario, Canada | Full-time | Dec 30 |
+| [Human Resources Business Partner (HRBP) - Healthcare](https://www.linkedin.com/jobs/view/human-resources-business-partner-hrbp-healthcare-at-maury-regional-health-4501105155) | Maury Regional Health | Columbia, Tennessee, United States | Full-time | Dec 30 |
+| [People and Culture Operations Business Partner](https://www.linkedin.com/jobs/view/people-and-culture-operations-business-partner-at-neogenomics-laboratories-4490938272) | NeoGenomics Laboratories | Aliso Viejo, California, United States | Full-time | Dec 30 |
+| [Manager, People Operations Business Partner](https://www.linkedin.com/jobs/view/manager-people-operations-business-partner-at-nortech-systems-inc-4491419009) | Nortech Systems, Inc. | Bemidji, Minnesota, United States | Full-time | Dec 30 |
 | [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-pib-group-4505184733) | PIB Group | London, England, United Kingdom | Full-time | Dec 30 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-picnic-technologies-4499877002) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
 | [People Business Partner - Tech](https://www.linkedin.com/jobs/view/people-business-partner-tech-at-picnic-technologies-4499870136) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
+| [People + Culture Business Partner, EMEA](https://www.linkedin.com/jobs/view/people-%2B-culture-business-partner-emea-at-purespectrum-4489177639) | PureSpectrum | London, England, United Kingdom | Full-time | Dec 30 |
+| [Director, People &amp; Culture Business Partner](https://www.linkedin.com/jobs/view/director-people-culture-business-partner-at-tomorrow-io-4507314294) | Tomorrow.io | Golden, Colorado, United States | Full-time | Dec 30 |
+| [HR Business Partner (HRBP)](https://www.linkedin.com/jobs/view/hr-business-partner-hrbp-at-wella-company-4496835554) | Wella Company | Gua, Pahang, Malaysia | Full-time | Dec 30 |
 | [People &amp; Culture Business Partner](https://www.linkedin.com/jobs/view/people-culture-business-partner-at-wilmar-sugar-australia-limited-4500229193) | Wilmar Sugar Australia Limited | Sarina, Queensland, Australia | Full-time | Dec 30 |
 | [People Service Business Partner](https://www.linkedin.com/jobs/view/people-service-business-partner-at-wrightington-wigan-and-leigh-nhs-foundation-trust-4507386020) | Wrightington, Wigan and Leigh NHS Foundation Trust | Wigan, England, United Kingdom | Full-time | Dec 30 |
 | [People Business Partner - NTB](https://www.linkedin.com/jobs/view/people-business-partner-ntb-at-a-p-moller-maersk-4490900661) | A.P. Moller - Maersk | Bremerhaven, Bremen, Germany | Full-time | Dec 29 |
@@ -22,6 +31,7 @@ Open HR jobs in this category: 37. Newest first. Updated December 31, 2026.
 | [Operations, People &amp; Business Partner](https://www.linkedin.com/jobs/view/operations-people-business-partner-at-lxd-4506878376) | LXD | Algeria | Contract | Dec 29 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-onestream-software-4506867195) | OneStream Software | United States | Full-time | Dec 29 |
 | [People Team Business Partner](https://www.linkedin.com/jobs/view/people-team-business-partner-at-pcsi-professional-contract-services-inc-4494456226) | PCSI - Professional Contract Services, Inc | Austin, Texas, United States | Full-time | Dec 29 |
+| [Human Resources Business Partner I (HRBP I)](https://www.linkedin.com/jobs/view/human-resources-business-partner-i-hrbp-i-at-university-of-massachusetts-amherst-4498240097) | University of Massachusetts Amherst | Amherst, Massachusetts, United States | Full-time | Dec 29 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-bolt-4473346498) | Bolt | Tallinn, Harju County, Estonia | Full-time | Dec 28 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-lyl-people-4506643826) | LYL People | Stockholm, Sweden | Full-time | Dec 28 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-nmbrs-4506800082) | Nmbrs | Rotterdam, South Holland, Netherlands <sub>+2 more</sub> | Contract | Dec 28 |

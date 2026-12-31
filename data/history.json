@@ -5,50 +5,50 @@
   "days": [
     {
       "date": "2026-12-31",
-      "open_roles": 314,
-      "added": 314,
-      "companies": 302,
-      "countries": 42,
+      "open_roles": 378,
+      "added": 378,
+      "companies": 359,
+      "countries": 45,
       "lookback_days": 2,
       "categories": {
         "hr-leadership": {
-          "open_roles": 42,
-          "added": 42,
+          "open_roles": 49,
+          "added": 49,
           "market_postings": 113
         },
         "recruiting": {
-          "open_roles": 42,
-          "added": 42,
+          "open_roles": 51,
+          "added": 51,
           "market_postings": 1078
         },
         "hr-business-partners": {
-          "open_roles": 37,
-          "added": 37,
+          "open_roles": 47,
+          "added": 47,
           "market_postings": 280
         },
         "people-operations": {
-          "open_roles": 36,
-          "added": 36,
+          "open_roles": 46,
+          "added": 46,
           "market_postings": 307
         },
         "compensation-benefits": {
-          "open_roles": 39,
-          "added": 39,
+          "open_roles": 45,
+          "added": 45,
           "market_postings": 988
         },
         "learning-development": {
-          "open_roles": 41,
-          "added": 41,
+          "open_roles": 49,
+          "added": 49,
           "market_postings": 371
         },
         "employee-relations": {
-          "open_roles": 41,
-          "added": 41,
+          "open_roles": 48,
+          "added": 48,
           "market_postings": 173
         },
         "hr-generalists": {
-          "open_roles": 36,
-          "added": 36,
+          "open_roles": 43,
+          "added": 43,
           "market_postings": 900
         }
       }

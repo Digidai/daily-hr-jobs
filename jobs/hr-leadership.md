@@ -1,6 +1,6 @@
 # HR Leadership
 
-Open HR jobs in this category: 42. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 49. Newest first. Updated December 31, 2026.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
@@ -8,17 +8,24 @@ Open HR jobs in this category: 42. Newest first. Updated December 31, 2026.
 | --- | --- | --- | --- | --- |
 | [Vice President, Human Resources - South America](https://www.linkedin.com/jobs/view/vice-president-human-resources-south-america-at-ball-corporation-4500022562) | Ball Corporation | São José dos Campos, São Paulo, Brazil | Full-time | Dec 30 |
 | [Chief People Officer](https://www.linkedin.com/jobs/view/chief-people-officer-at-cfs-4497459729)<br><sub>$200k-$220k/yr</sub> | CFS | Fort Wayne, Indiana, United States | Full-time | Dec 30 |
-| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-encompass-health-4499450443)<br><sub>$90k-$110k/yr</sub> | Encompass Health | Middletown, Delaware, United States | Full-time | Dec 30 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-encompass-health-4499450443)<br><sub>$90k-$110k/yr</sub> | Encompass Health | Middletown, Delaware, United States <sub>+2 more</sub> | Full-time | Dec 30 |
 | [Vice President, Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-excelitas-technologies-corp-4489266666) | Excelitas Technologies Corp. | Pittsburgh, Pennsylvania, United States | Full-time | Dec 30 |
 | [Chief Human Resources Officer](https://www.linkedin.com/jobs/view/chief-human-resources-officer-at-health-first-4506868049) | Health First | Melbourne, Florida, United States | Full-time | Dec 30 |
 | [Director of People and Culture (HR)](https://www.linkedin.com/jobs/view/director-of-people-and-culture-hr-at-middleby-coffee-4389840818) | Middleby Coffee | Renton, Washington, United States | Full-time | Dec 30 |
 | [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-saint-gobain-north-america-4500077225) | Saint-Gobain North America | Malvern, Pennsylvania, United States | Full-time | Dec 30 |
 | [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-capstoneone-search-4505586589)<br><sub>$175k-$200k/yr</sub> | CapstoneONE Search | Grand Rapids, United States | Full-time | Dec 29 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-confidential-4505592483)<br><sub>$140k-$160k/yr</sub> | Confidential | Tampa, Florida, United States | Full-time | Dec 29 |
 | [CHIEF PEOPLE OFFICER](https://www.linkedin.com/jobs/view/chief-people-officer-at-department-of-behavioral-health-and-developmental-services-4505032310) | Department of Behavioral Health and Developmental Services | Williamsburg, Virginia, United States | Full-time | Dec 29 |
+| [Head of People](https://www.linkedin.com/jobs/view/head-of-people-at-eka-robotics-4479161632) | Eka Robotics | Boston, Massachusetts, United States | Full-time | Dec 29 |
+| [Director, Human Resources](https://www.linkedin.com/jobs/view/director-human-resources-at-elanco-4491363065) | Elanco | Clinton, Indiana, United States | Full-time | Dec 29 |
 | [Vice President Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-hubbard-broadcasting-inc-4506819931)<br><sub>$200k-$260k/yr</sub> | Hubbard Broadcasting, Inc. | Minneapolis, Minnesota, United States | Full-time | Dec 29 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-lhh-4505589867)<br><sub>$120k-$160k/yr</sub> | LHH | Texas, United States | Full-time | Dec 29 |
 | [Vice President Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-lu-guasco-co-4494077741) | Lu Guasco &amp; Co. | Miami, Florida, United States | Full-time | Dec 29 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-nortia-staffing-human-resources-accounting-and-administrative-staffing-4504494366) | Nortia Staffing - Human Resources, Accounting and Administrative Staffing | Redwood City, California, United States | Full-time | Dec 29 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-sgs-4488696265) | SGS | Yokohama, Japan | Full-time | Dec 29 |
 | [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-talent-edge-recruiting-4506875528)<br><sub>$190k-$210k/yr</sub> | Talent Edge Recruiting | Union City, California, United States | Full-time | Dec 29 |
 | [Vice President, Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-talent-wave-associates-4505011941)<br><sub>$175k-$200k/yr</sub> | Talent Wave Associates | Dallas, Texas, United States | Full-time | Dec 29 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-the-iowa-clinic-4506881286) | The Iowa Clinic | West Des Moines, Iowa, United States | Full-time | Dec 29 |
 | [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-the-sterling-choice-4496776863)<br><sub>$120k-$140k/yr</sub> | The Sterling Choice | Washington, United States | Full-time | Dec 29 |
 | [Senior Vice President of Human Resources (Enterprise](https://www.linkedin.com/jobs/view/senior-vice-president-of-human-resources-enterprise-at-tricor-insurance-4506800922) | TRICOR Insurance | Lancaster, Wisconsin, United States | Full-time | Dec 29 |
 | [Chief Human Resources Officer](https://www.linkedin.com/jobs/view/chief-human-resources-officer-at-confidential-company-4506664556) | Confidential Company | Chicago, Illinois, United States | Full-time | Dec 28 |

@@ -2,8 +2,8 @@
   "schema_version": 1,
   "topic": "Daily HR Jobs",
   "updated": "2026-12-31",
-  "source": "Metix AI (https://platform.metix.ai)",
-  "count": 314,
+  "source": "Metix AI (https://metix.ai)",
+  "count": 378,
   "jobs": [
     {
       "key": "0fac5622c4e59f1d",
@@ -36,6 +36,21 @@
       "more_locations": []
     },
     {
+      "key": "5f4f8403dc3b21e0",
+      "title": "Talent Acquisition Partner, Tech",
+      "company": "Airwallex",
+      "location": "Shanghai, China",
+      "category": "recruiting",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/talent-acquisition-partner-tech-at-airwallex-4497954362",
+      "country": "China",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "695c9de31dc72209",
       "title": "Technical Learning and Development Specialist",
       "company": "Allegro MicroSystems",
@@ -51,6 +66,21 @@
       "more_locations": []
     },
     {
+      "key": "0b523fd4c4cd4f41",
+      "title": "Employee Relations Manager",
+      "company": "Amalgamated Bank",
+      "location": "New York, United States",
+      "category": "employee-relations",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/employee-relations-manager-at-amalgamated-bank-4498242889",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "$150k-$160k/yr",
+      "more_locations": []
+    },
+    {
       "key": "aac0cefdae919e8c",
       "title": "HR Operations Analyst",
       "company": "AMH",
@@ -63,6 +93,21 @@
       "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
       "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "bb6c963cfe3ee008",
+      "title": "Sr Manager Leadership & Talent Development",
+      "company": "Applicantz",
+      "location": "Toronto, Ontario, Canada",
+      "category": "learning-development",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/sr-manager-leadership-talent-development-at-applicantz-4507504071",
+      "country": "Canada",
+      "employment_type": "Contract",
+      "seniority": "Mid-Senior level",
+      "salary": "CA$65-CA$75/hr",
       "more_locations": []
     },
     {
@@ -83,6 +128,21 @@
         "Las Vegas, Nevada, United States",
         "Tucson, Arizona, United States"
       ]
+    },
+    {
+      "key": "f66975143c636311",
+      "title": "Senior Manager, People Analytics",
+      "company": "Astranis Space Technologies",
+      "location": "San Francisco, California, United States",
+      "category": "people-operations",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/senior-manager-people-analytics-at-astranis-space-technologies-4497904149",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
     },
     {
       "key": "7e2d42c3edb849bd",
@@ -127,6 +187,21 @@
       "employment_type": "Full-time",
       "seniority": "Not Applicable",
       "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "40902845fd9c2679",
+      "title": "Senior Manager Human Resources Operations",
+      "company": "Central States Funds/TeamCare",
+      "location": "Chicago, Illinois, United States",
+      "category": "people-operations",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/senior-manager-human-resources-operations-at-central-states-funds-teamcare-4507081197",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "$120k-$145k/yr",
       "more_locations": []
     },
     {
@@ -222,6 +297,21 @@
       "more_locations": []
     },
     {
+      "key": "b89f10f95f0bd805",
+      "title": "People & Culture Business Partner | Hotel Free West",
+      "company": "Columbia Hospitality",
+      "location": "Big Sky, Montana, United States",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/people-culture-business-partner-hotel-free-west-at-columbia-hospitality-4492851104",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "e9b8e1cedb895b1d",
       "title": "Learning and Development Specialist – Trainer",
       "company": "Conduent",
@@ -252,6 +342,21 @@
       "more_locations": []
     },
     {
+      "key": "a3b3867916bf25cf",
+      "title": "Talent Acquisition Partner, DPS",
+      "company": "Danfoss",
+      "location": "Ville-la-Grand, Auvergne-Rhône-Alpes, France",
+      "category": "recruiting",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/talent-acquisition-partner-dps-at-danfoss-4483546925",
+      "country": "France",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "7c042bccbf302569",
       "title": "HR Information Systems Analyst",
       "company": "Davie",
@@ -275,6 +380,21 @@
       "posted": "2026-12-30",
       "added": "2026-12-31",
       "url": "https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-day-zimmermann-4490931062",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "d8f165ec2b43d43b",
+      "title": "Human Resources Business Partner",
+      "company": "Derby City Gaming & Hotel",
+      "location": "Louisville, Kentucky, United States",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-business-partner-at-derby-city-gaming-hotel-4483245308",
       "country": "United States",
       "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
@@ -324,7 +444,10 @@
       "employment_type": "Full-time",
       "seniority": "Director",
       "salary": "$90k-$110k/yr",
-      "more_locations": []
+      "more_locations": [
+        "Flowood, Mississippi, United States",
+        "Jacksonville, Florida, United States"
+      ]
     },
     {
       "key": "5c782ad7a95ac525",
@@ -417,6 +540,36 @@
       "more_locations": []
     },
     {
+      "key": "599eae82568d1640",
+      "title": "Sr Talent Acquisition Partner",
+      "company": "Generac",
+      "location": "Sussex, Wisconsin, United States",
+      "category": "recruiting",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/sr-talent-acquisition-partner-at-generac-4490285810",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "efcb0bd2a5d4b164",
+      "title": "Learning and Capability Development Manager - Marketing",
+      "company": "Google Operations Center",
+      "location": "Mexico City, Mexico",
+      "category": "learning-development",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/learning-and-capability-development-manager-marketing-at-google-operations-center-4483618976",
+      "country": "Mexico",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "5d98186ed3efb3c7",
       "title": "Employee Relations Manager",
       "company": "Grant Thornton UK",
@@ -494,6 +647,36 @@
       "more_locations": []
     },
     {
+      "key": "30bd6ea3d567f801",
+      "title": "Human Resources Generalist",
+      "company": "Hercules Crane & Lifting Supplies",
+      "location": "Dartmouth, Nova Scotia, Canada",
+      "category": "hr-generalists",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-generalist-at-hercules-crane-lifting-supplies-4506663012",
+      "country": "Canada",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "269fc0c2955202ce",
+      "title": "People Business Partner - Prime 100",
+      "company": "Hill's Pet Nutrition",
+      "location": "Melbourne, Victoria, Australia",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/people-business-partner-prime-100-at-hill-s-pet-nutrition-4497431245",
+      "country": "Australia",
+      "employment_type": "Full-time",
+      "seniority": "Not Applicable",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "6588c860d60e981e",
       "title": "Human Resources Generalist",
       "company": "Horizon Health Corporation",
@@ -539,6 +722,21 @@
       "more_locations": []
     },
     {
+      "key": "4e5d63256dd125ba",
+      "title": "Analista de People Analytics",
+      "company": "J&T Express Brasil",
+      "location": "Blumenau, Santa Catarina, Brazil",
+      "category": "people-operations",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/analista-de-people-analytics-at-j-t-express-brasil-4499400457",
+      "country": "Brazil",
+      "employment_type": "Full-time",
+      "seniority": "Entry level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "a718db99766eed78",
       "title": "Employee Relations Manager",
       "company": "James Andrews Recruitment Solutions Ltd",
@@ -552,6 +750,23 @@
       "seniority": "Mid-Senior level",
       "salary": "£50k-£60k/yr",
       "more_locations": []
+    },
+    {
+      "key": "04823ea9b3ab7f6f",
+      "title": "Senior Talent Acquisition Partner",
+      "company": "JFrog",
+      "location": "Atlanta, Georgia, United States",
+      "category": "recruiting",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/senior-talent-acquisition-partner-at-jfrog-4499022391",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": [
+        "San Francisco, California, United States"
+      ]
     },
     {
       "key": "3bdc327d76fb63b7",
@@ -597,7 +812,8 @@
       "seniority": "Mid-Senior level",
       "salary": "",
       "more_locations": [
-        "Summit, New Jersey, United States"
+        "Summit, New Jersey, United States",
+        "Toronto, Ontario, Canada"
       ]
     },
     {
@@ -624,6 +840,21 @@
       "posted": "2026-12-30",
       "added": "2026-12-31",
       "url": "https://www.linkedin.com/jobs/view/human-resources-generalist-at-landrum-hr-solution-4507510197",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "fbaafa871c3cd1d4",
+      "title": "Labor Relations Leader",
+      "company": "Liberty",
+      "location": "Londonderry, New Hampshire, United States",
+      "category": "employee-relations",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/labor-relations-leader-at-liberty-4496873089",
       "country": "United States",
       "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
@@ -706,6 +937,21 @@
       "more_locations": []
     },
     {
+      "key": "a5b19f162bf213ec",
+      "title": "Human Resources Business Partner (HRBP) - Healthcare",
+      "company": "Maury Regional Health",
+      "location": "Columbia, Tennessee, United States",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-business-partner-hrbp-healthcare-at-maury-regional-health-4501105155",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "4da721f2f5539528",
       "title": "Labor Relations Analyst",
       "company": "Michels Corporation",
@@ -751,6 +997,51 @@
       "more_locations": []
     },
     {
+      "key": "c3cf5414d7cec7c7",
+      "title": "Talent, Learning & Development Manager",
+      "company": "Morehouse School of Medicine",
+      "location": "Atlanta, United States",
+      "category": "learning-development",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/talent-learning-development-manager-at-morehouse-school-of-medicine-4499281893",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "b0b59d7c524ce48a",
+      "title": "Human Resources Generalist",
+      "company": "Neighborhood Legal Services, Inc. of Western New York",
+      "location": "Buffalo, New York, United States",
+      "category": "hr-generalists",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-generalist-at-neighborhood-legal-services-inc-of-western-new-york-4490139260",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "$55k-$70k/yr",
+      "more_locations": []
+    },
+    {
+      "key": "3ec405f83beec5c0",
+      "title": "People and Culture Operations Business Partner",
+      "company": "NeoGenomics Laboratories",
+      "location": "Aliso Viejo, California, United States",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/people-and-culture-operations-business-partner-at-neogenomics-laboratories-4490938272",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "fa824e9851255ab4",
       "title": "Global Total Rewards Manager",
       "company": "Netcraft",
@@ -760,6 +1051,36 @@
       "added": "2026-12-31",
       "url": "https://www.linkedin.com/jobs/view/global-total-rewards-manager-at-netcraft-4495282342",
       "country": "United Kingdom",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "d8b34851ee73adc1",
+      "title": "Sr. System Analyst - HR Systems - Seattle, WA (Hybrid)",
+      "company": "Nordstrom",
+      "location": "Seattle, Washington, United States",
+      "category": "people-operations",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/sr-system-analyst-hr-systems-seattle-wa-hybrid-at-nordstrom-4499460476",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "a4e58e541025c268",
+      "title": "Manager, People Operations Business Partner",
+      "company": "Nortech Systems, Inc.",
+      "location": "Bemidji, Minnesota, United States",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/manager-people-operations-business-partner-at-nortech-systems-inc-4491419009",
+      "country": "United States",
       "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
       "salary": "",
@@ -811,6 +1132,21 @@
       "more_locations": []
     },
     {
+      "key": "88c1b88f0781c850",
+      "title": "HR Talent, Learning&Development Coordinator",
+      "company": "PEOPLE",
+      "location": "Udine, Friuli-Venezia Giulia, Italy",
+      "category": "learning-development",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/hr-talent-learning-development-coordinator-at-people-4494201435",
+      "country": "Italy",
+      "employment_type": "Full-time",
+      "seniority": "Associate",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "ca8ba2a8128cd6f7",
       "title": "Senior People Business Partner",
       "company": "PIB Group",
@@ -850,6 +1186,36 @@
       "added": "2026-12-31",
       "url": "https://www.linkedin.com/jobs/view/people-business-partner-tech-at-picnic-technologies-4499870136",
       "country": "Netherlands",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "0b7f98e495aae52f",
+      "title": "People + Culture Business Partner, EMEA",
+      "company": "PureSpectrum",
+      "location": "London, England, United Kingdom",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/people-%2B-culture-business-partner-emea-at-purespectrum-4489177639",
+      "country": "United Kingdom",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "de750287fc4b87d5",
+      "title": "Senior Learning & Leadership Development Specialist",
+      "company": "Regeneron",
+      "location": "Sleepy Hollow, New York, United States",
+      "category": "learning-development",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/senior-learning-leadership-development-specialist-at-regeneron-4498486912",
+      "country": "United States",
       "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
       "salary": "",
@@ -916,6 +1282,23 @@
       "more_locations": []
     },
     {
+      "key": "14397fc386f37607",
+      "title": "Compensation & Benefits Professional",
+      "company": "Schaeffler",
+      "location": "Kysucké Nové Mesto, Žilina, Slovakia",
+      "category": "compensation-benefits",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/compensation-benefits-professional-at-schaeffler-4489601362",
+      "country": "Slovakia",
+      "employment_type": "Full-time",
+      "seniority": "Associate",
+      "salary": "",
+      "more_locations": [
+        "Skalica, Trnava Region, Slovakia"
+      ]
+    },
+    {
       "key": "800ca58a1e285226",
       "title": "Human Resources Generalist",
       "company": "Securitas Security Services USA, Inc.",
@@ -957,6 +1340,21 @@
       "country": "United Kingdom",
       "employment_type": "Full-time",
       "seniority": "Director",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "b7efabfa2127d55f",
+      "title": "Talent Acquisition Partner, Revenue",
+      "company": "Stronghouse",
+      "location": "Addison, Texas, United States",
+      "category": "recruiting",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/talent-acquisition-partner-revenue-at-stronghouse-4507543002",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
       "salary": "",
       "more_locations": []
     },
@@ -1036,6 +1434,21 @@
       "more_locations": []
     },
     {
+      "key": "0a5463dd2ca754ff",
+      "title": "Director, People & Culture Business Partner",
+      "company": "Tomorrow.io",
+      "location": "Golden, Colorado, United States",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/director-people-culture-business-partner-at-tomorrow-io-4507314294",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "9e8e2d3cb7e8f7e5",
       "title": "Hr Operations Analyst",
       "company": "Universia Colombia",
@@ -1048,6 +1461,21 @@
       "employment_type": "Full-time",
       "seniority": "Entry level",
       "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "6937cb05ba7da1a8",
+      "title": "Labor Relations Manager",
+      "company": "Venteon",
+      "location": "Sterling Heights, Michigan, United States",
+      "category": "employee-relations",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/labor-relations-manager-at-venteon-4506809746",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "$100k-$135k/yr",
       "more_locations": []
     },
     {
@@ -1075,6 +1503,21 @@
       "added": "2026-12-31",
       "url": "https://www.linkedin.com/jobs/view/total-rewards-and-compensation-manager-1364-at-watches-of-switzerland-group-plc-4475883999",
       "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "d71a08f248b48d7c",
+      "title": "HR Business Partner (HRBP)",
+      "company": "Wella Company",
+      "location": "Gua, Pahang, Malaysia",
+      "category": "hr-business-partners",
+      "posted": "2026-12-30",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/hr-business-partner-hrbp-at-wella-company-4496835554",
+      "country": "Malaysia",
       "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
       "salary": "",
@@ -1200,7 +1643,9 @@
       "employment_type": "Full-time",
       "seniority": "Executive",
       "salary": "",
-      "more_locations": []
+      "more_locations": [
+        "San Francisco, California, United States"
+      ]
     },
     {
       "key": "dfbf77656ad4a40e",
@@ -1212,6 +1657,21 @@
       "added": "2026-12-31",
       "url": "https://www.linkedin.com/jobs/view/people-business-partner-ntb-at-a-p-moller-maersk-4490900661",
       "country": "Germany",
+      "employment_type": "Full-time",
+      "seniority": "Not Applicable",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "a12974769dd7f190",
+      "title": "People Partner Manager, HR Operations – Maersk Contract Logistics (MCL)",
+      "company": "A.P. Moller - Maersk",
+      "location": "Quezon City, National Capital Region, Philippines",
+      "category": "people-operations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/people-partner-manager-hr-operations-%E2%80%93-maersk-contract-logistics-mcl-at-a-p-moller-maersk-4490296758",
+      "country": "Philippines",
       "employment_type": "Full-time",
       "seniority": "Not Applicable",
       "salary": "",
@@ -1329,6 +1789,21 @@
       "more_locations": []
     },
     {
+      "key": "4e5ed93a293b8cb9",
+      "title": "Senior Manager, Total Rewards",
+      "company": "Capital One",
+      "location": "Bengaluru, Karnataka, India",
+      "category": "compensation-benefits",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/senior-manager-total-rewards-at-capital-one-4506820554",
+      "country": "India",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "cb8fdf439542341b",
       "title": "Human Resources Director",
       "company": "CapstoneONE Search",
@@ -1359,6 +1834,36 @@
       "more_locations": []
     },
     {
+      "key": "f0934fea61ec8da0",
+      "title": "Talent Development & Learning Coordinator",
+      "company": "Chedraui USA",
+      "location": "Commerce, California, United States",
+      "category": "learning-development",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/talent-development-learning-coordinator-at-chedraui-usa-4506888444",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Entry level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "0684509eb26aa31c",
+      "title": "Human Resources Director",
+      "company": "Confidential",
+      "location": "Tampa, Florida, United States",
+      "category": "hr-leadership",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-director-at-confidential-4505592483",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Director",
+      "salary": "$140k-$160k/yr",
+      "more_locations": []
+    },
+    {
       "key": "465c4846001b3183",
       "title": "Learning and Development Manager",
       "company": "Confidential Jobs",
@@ -1370,6 +1875,21 @@
       "country": "Philippines",
       "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "a81cef6a652a3268",
+      "title": "Human Resources Generalist",
+      "company": "COREcruitment Ltd",
+      "location": "Amsterdam, Netherlands",
+      "category": "hr-generalists",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-generalist-at-corecruitment-ltd-4507032249",
+      "country": "Netherlands",
+      "employment_type": "Full-time",
+      "seniority": "Associate",
       "salary": "",
       "more_locations": []
     },
@@ -1419,6 +1939,51 @@
       "more_locations": []
     },
     {
+      "key": "bed0d456beae2059",
+      "title": "Labor Relations Superintendent",
+      "company": "Eaton",
+      "location": "Ciudad Juárez, Chihuahua, Mexico",
+      "category": "employee-relations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/labor-relations-superintendent-at-eaton-4427843040",
+      "country": "Mexico",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "c10f2a62ce109eee",
+      "title": "Head of People",
+      "company": "Eka Robotics",
+      "location": "Boston, Massachusetts, United States",
+      "category": "hr-leadership",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/head-of-people-at-eka-robotics-4479161632",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Executive",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "b3f1f03c6177c94f",
+      "title": "Director, Human Resources",
+      "company": "Elanco",
+      "location": "Clinton, Indiana, United States",
+      "category": "hr-leadership",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/director-human-resources-at-elanco-4491363065",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Director",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "f160bf4a4a0e6d1c",
       "title": "Talent Acquisition Partner",
       "company": "Elanco",
@@ -1429,6 +1994,21 @@
       "url": "https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-elanco-4500364053",
       "country": "United States",
       "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "69361f720ad757f1",
+      "title": "Talent Acquisition Partner (Contractor)",
+      "company": "ENGIE North America Inc.",
+      "location": "Houston, Texas, United States",
+      "category": "recruiting",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/talent-acquisition-partner-contractor-at-engie-north-america-inc-4499410789",
+      "country": "United States",
+      "employment_type": "Contract",
       "seniority": "Mid-Senior level",
       "salary": "",
       "more_locations": []
@@ -1481,6 +2061,21 @@
       ]
     },
     {
+      "key": "d2d4055f6a9d8b45",
+      "title": "Field Talent Acquisition Partner",
+      "company": "GFL Environmental Inc.",
+      "location": "Bethel Heights, Arkansas, United States",
+      "category": "recruiting",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/field-talent-acquisition-partner-at-gfl-environmental-inc-4499275768",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "5d133385e9a9c332",
       "title": "Sr Director, Inclusion & Diversity",
       "company": "Gilead Sciences",
@@ -1492,6 +2087,36 @@
       "country": "United States",
       "employment_type": "Full-time",
       "seniority": "Not Applicable",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "e96f5a4ffb479765",
+      "title": "Human Resources Generalist",
+      "company": "Hitachi Rail",
+      "location": "Pearl City, Hawaii, United States",
+      "category": "hr-generalists",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-generalist-at-hitachi-rail-4479384934",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "3479dd771a6f6360",
+      "title": "Human Resources Generalist",
+      "company": "HRUCKUS",
+      "location": "Boston, Massachusetts, United States",
+      "category": "hr-generalists",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-generalist-at-hruckus-4505016575",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
       "salary": "",
       "more_locations": []
     },
@@ -1526,6 +2151,21 @@
       "more_locations": []
     },
     {
+      "key": "4fea43faaa62d5ba",
+      "title": "Head of Human Resources Operations",
+      "company": "Instant Impact",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "category": "people-operations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/head-of-human-resources-operations-at-instant-impact-4494893570",
+      "country": "Poland",
+      "employment_type": "Full-time",
+      "seniority": "Director",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "7e20aabe04199834",
       "title": "Talent Acquisition Sourcer",
       "company": "ISS Facility Services Belgium & Luxembourg",
@@ -1556,6 +2196,21 @@
       "more_locations": []
     },
     {
+      "key": "f60a1af31f15a1dd",
+      "title": "Director of Total Rewards",
+      "company": "Jacobs",
+      "location": "Copenhagen, Denmark",
+      "category": "compensation-benefits",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/director-of-total-rewards-at-jacobs-4499250429",
+      "country": "Denmark",
+      "employment_type": "Full-time",
+      "seniority": "Not Applicable",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "3fdf2587c3e5906c",
       "title": "Talent Acquisition Partner",
       "company": "Johnson Controls",
@@ -1567,6 +2222,36 @@
       "country": "Australia",
       "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "990accffea735038",
+      "title": "Principal - People Analytics",
+      "company": "Korn Ferry",
+      "location": "New York, United States",
+      "category": "people-operations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/principal-people-analytics-at-korn-ferry-4499457495",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "2b0ff4a1708e59b9",
+      "title": "Director of Youth Development & Organizational Learning",
+      "company": "LegacyWorksICT",
+      "location": "Wichita, Kansas, United States",
+      "category": "learning-development",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/director-of-youth-development-organizational-learning-at-legacyworksict-4503624377",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Director",
       "salary": "",
       "more_locations": []
     },
@@ -1598,6 +2283,21 @@
       "employment_type": "Temporary",
       "seniority": "Associate",
       "salary": "$30-$40/hr",
+      "more_locations": []
+    },
+    {
+      "key": "c13db87543128c2d",
+      "title": "Human Resources Director",
+      "company": "LHH",
+      "location": "Texas, United States",
+      "category": "hr-leadership",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-director-at-lhh-4505589867",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Director",
+      "salary": "$120k-$160k/yr",
       "more_locations": []
     },
     {
@@ -1656,6 +2356,21 @@
       "url": "https://www.linkedin.com/jobs/view/operations-people-business-partner-at-lxd-4506878376",
       "country": "Algeria",
       "employment_type": "Contract",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "86acf575487d5ec5",
+      "title": "Labor Relations Specialist",
+      "company": "LynLake Centers for WellBeing",
+      "location": "Minneapolis, Minnesota, United States",
+      "category": "employee-relations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/labor-relations-specialist-at-lynlake-centers-for-wellbeing-4506876001",
+      "country": "United States",
+      "employment_type": "Full-time",
       "seniority": "Mid-Senior level",
       "salary": "",
       "more_locations": []
@@ -1721,6 +2436,21 @@
       "more_locations": []
     },
     {
+      "key": "591cb8f39cd9468a",
+      "title": "Human Resources Generalist",
+      "company": "Midwest Express Clinic",
+      "location": "Chicago, Illinois, United States",
+      "category": "hr-generalists",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-generalist-at-midwest-express-clinic-4505033002",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "351017a681adad90",
       "title": "People Analytics",
       "company": "Moove Cars",
@@ -1766,6 +2496,21 @@
       "more_locations": []
     },
     {
+      "key": "03ca63755af5d3b1",
+      "title": "Generalist Human Resources",
+      "company": "Nestlé Purina North America",
+      "location": "Hartwell, Georgia, United States",
+      "category": "hr-generalists",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/generalist-human-resources-at-nestl%C3%A9-purina-north-america-4506847036",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Associate",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "f810a1a2122573cb",
       "title": "Diversity & Inclusion Specialist 3",
       "company": "New York State Department of Civil Service",
@@ -1790,6 +2535,21 @@
       "added": "2026-12-31",
       "url": "https://www.linkedin.com/jobs/view/people-experience-manager-hr-operations-at-next-ventures-4504638347",
       "country": "Malaysia",
+      "employment_type": "Full-time",
+      "seniority": "Director",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "443c507b97c50e52",
+      "title": "Human Resources Director",
+      "company": "Nortia Staffing - Human Resources, Accounting and Administrative Staffing",
+      "location": "Redwood City, California, United States",
+      "category": "hr-leadership",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-director-at-nortia-staffing-human-resources-accounting-and-administrative-staffing-4504494366",
+      "country": "United States",
       "employment_type": "Full-time",
       "seniority": "Director",
       "salary": "",
@@ -1856,6 +2616,36 @@
       "more_locations": []
     },
     {
+      "key": "910cebf7f8f1214c",
+      "title": "Senior Talent Acquisition Partner",
+      "company": "Porch Group",
+      "location": "Colombia",
+      "category": "recruiting",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/senior-talent-acquisition-partner-at-porch-group-4465812714",
+      "country": "Colombia",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "08058c1c8c74a006",
+      "title": "Employee Relations Advisor",
+      "company": "Primark",
+      "location": "Milan, Lombardy, Italy",
+      "category": "employee-relations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/employee-relations-advisor-at-primark-4502655048",
+      "country": "Italy",
+      "employment_type": "Full-time",
+      "seniority": "Associate",
+      "salary": "",
+      "more_locations": []
+    },
+    {
       "key": "f533e06340b53f7a",
       "title": "HR Systems and Data Analyst",
       "company": "Primary Services",
@@ -1901,6 +2691,51 @@
       "more_locations": []
     },
     {
+      "key": "ba98bbf6b919ae76",
+      "title": "Compensation & Benefits Manager",
+      "company": "Rally House",
+      "location": "Lenexa, Kansas, United States",
+      "category": "compensation-benefits",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/compensation-benefits-manager-at-rally-house-4419647000",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "fe497e7833ee6017",
+      "title": "HR Operations Senior Analyst with French",
+      "company": "Reckitt",
+      "location": "Warsaw, Mazowieckie, Poland",
+      "category": "people-operations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/hr-operations-senior-analyst-with-french-at-reckitt-4507011239",
+      "country": "Poland",
+      "employment_type": "Volunteer",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "2e0d25ca7e93b8f3",
+      "title": "Compensation Benefits Manager",
+      "company": "Robert Half",
+      "location": "Jeffersonville, Indiana, United States",
+      "category": "compensation-benefits",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/compensation-benefits-manager-at-robert-half-4505812137",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "$120k-$150k/yr",
+      "more_locations": []
+    },
+    {
       "key": "4f35d4fee801e139",
       "title": "Learning and Development Specialist",
       "company": "Seven Hills Foundation",
@@ -1916,6 +2751,36 @@
       "more_locations": []
     },
     {
+      "key": "662d65809d870b0c",
+      "title": "Human Resources Director",
+      "company": "SGS",
+      "location": "Yokohama, Japan",
+      "category": "hr-leadership",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-director-at-sgs-4488696265",
+      "country": "Japan",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "46d7b1aef8007a49",
+      "title": "Manager, People Development, Custom Learning and Design",
+      "company": "Skadden, Arps, Slate, Meagher & Flom LLP and Affiliates",
+      "location": "New York, United States",
+      "category": "learning-development",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://skadden.wd5.myworkdayjobs.com/Skadden_Careers/job/New-York/Manager--People-Development--Custom-Learning-and-Design_JR_2434?source=LinkedIn",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "$155k-$175k/yr",
+      "more_locations": []
+    },
+    {
       "key": "58a843534ee7b36b",
       "title": "Talent Acquisition Partner",
       "company": "Solantis",
@@ -1927,6 +2792,51 @@
       "country": "France",
       "employment_type": "Full-time",
       "seniority": "Not Applicable",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "24005d2da088589d",
+      "title": "Tech Talent Acquisition Partner",
+      "company": "Solantis",
+      "location": "Paris, France",
+      "category": "recruiting",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/tech-talent-acquisition-partner-at-solantis-4493815679",
+      "country": "France",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "4b6a4c0a5139c6a3",
+      "title": "Employee Relations Partner",
+      "company": "Sony Interactive Entertainment",
+      "location": "London, England, United Kingdom",
+      "category": "employee-relations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/employee-relations-partner-at-sony-interactive-entertainment-4496800260",
+      "country": "United Kingdom",
+      "employment_type": "Full-time",
+      "seniority": "Not Applicable",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "304ec93f5d57364b",
+      "title": "Human Resources Business Partner - Operations",
+      "company": "Southern Glazer's Wine & Spirits",
+      "location": "Geismar, Louisiana, United States",
+      "category": "people-operations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-business-partner-operations-at-southern-glazer-s-wine-spirits-4506878419",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
       "salary": "",
       "more_locations": []
     },
@@ -1991,6 +2901,21 @@
       "more_locations": []
     },
     {
+      "key": "15f8fad18b3a4cfc",
+      "title": "Jr Human Resources Operations Specialist",
+      "company": "TCWGlobal",
+      "location": "Sunnyvale, California, United States",
+      "category": "people-operations",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/jr-human-resources-operations-specialist-at-tcwglobal-4496661479",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Associate",
+      "salary": "$35-$45/hr",
+      "more_locations": []
+    },
+    {
       "key": "05adaa92878d956a",
       "title": "Senior Learning and Development Partner",
       "company": "The Evolv Collection",
@@ -2002,6 +2927,21 @@
       "country": "United Kingdom",
       "employment_type": "Full-time",
       "seniority": "Associate",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "83b063282a9c8711",
+      "title": "Human Resources Director",
+      "company": "The Iowa Clinic",
+      "location": "West Des Moines, Iowa, United States",
+      "category": "hr-leadership",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-director-at-the-iowa-clinic-4506881286",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
       "salary": "",
       "more_locations": []
     },
@@ -2078,6 +3018,36 @@
       "employment_type": "Full-time",
       "seniority": "Not Applicable",
       "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "62b5125cef3b9d51",
+      "title": "Human Resources Business Partner I (HRBP I)",
+      "company": "University of Massachusetts Amherst",
+      "location": "Amherst, Massachusetts, United States",
+      "category": "hr-business-partners",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/human-resources-business-partner-i-hrbp-i-at-university-of-massachusetts-amherst-4498240097",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Mid-Senior level",
+      "salary": "",
+      "more_locations": []
+    },
+    {
+      "key": "1380da4905ba03cc",
+      "title": "Director of Total Rewards",
+      "company": "URM Stores Inc",
+      "location": "Spokane, Idaho, United States",
+      "category": "compensation-benefits",
+      "posted": "2026-12-29",
+      "added": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/director-of-total-rewards-at-urm-stores-inc-4501541428",
+      "country": "United States",
+      "employment_type": "Full-time",
+      "seniority": "Director",
+      "salary": "$140k-$175k/yr",
       "more_locations": []
     },
     {

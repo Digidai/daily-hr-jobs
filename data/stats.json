@@ -3,67 +3,67 @@
   "source": "Metix AI (https://metix.ai)",
   "updated": "2026-12-31",
   "latest_batch": "2026-12-31",
-  "open_roles": 314,
-  "added_in_latest_batch": 314,
-  "companies": 302,
-  "countries": 42,
+  "open_roles": 378,
+  "added_in_latest_batch": 378,
+  "companies": 359,
+  "countries": 45,
   "lookback_days": 2,
   "retention_days": 14,
   "categories": [
     {
       "slug": "hr-leadership",
       "name": "HR Leadership",
-      "open_roles": 42,
-      "added_in_latest_batch": 42,
+      "open_roles": 49,
+      "added_in_latest_batch": 49,
       "market_postings": 113
     },
     {
       "slug": "recruiting",
       "name": "Recruiting and Talent Acquisition",
-      "open_roles": 42,
-      "added_in_latest_batch": 42,
+      "open_roles": 51,
+      "added_in_latest_batch": 51,
       "market_postings": 1078
     },
     {
       "slug": "hr-business-partners",
       "name": "HR Business Partners",
-      "open_roles": 37,
-      "added_in_latest_batch": 37,
+      "open_roles": 47,
+      "added_in_latest_batch": 47,
       "market_postings": 280
     },
     {
       "slug": "people-operations",
       "name": "People Operations and HRIS",
-      "open_roles": 36,
-      "added_in_latest_batch": 36,
+      "open_roles": 46,
+      "added_in_latest_batch": 46,
       "market_postings": 307
     },
     {
       "slug": "compensation-benefits",
       "name": "Compensation, Benefits and Payroll",
-      "open_roles": 39,
-      "added_in_latest_batch": 39,
+      "open_roles": 45,
+      "added_in_latest_batch": 45,
       "market_postings": 988
     },
     {
       "slug": "learning-development",
       "name": "Learning and Development",
-      "open_roles": 41,
-      "added_in_latest_batch": 41,
+      "open_roles": 49,
+      "added_in_latest_batch": 49,
       "market_postings": 371
     },
     {
       "slug": "employee-relations",
       "name": "Employee Relations and Experience",
-      "open_roles": 41,
-      "added_in_latest_batch": 41,
+      "open_roles": 48,
+      "added_in_latest_batch": 48,
       "market_postings": 173
     },
     {
       "slug": "hr-generalists",
       "name": "HR Generalists and Managers",
-      "open_roles": 36,
-      "added_in_latest_batch": 36,
+      "open_roles": 43,
+      "added_in_latest_batch": 43,
       "market_postings": 900
     }
   ]

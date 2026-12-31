@@ -13,7 +13,7 @@ A list of HR jobs from around the world, refreshed every day by a GitHub Action.
 Job data by [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm_campaign=daily-hr-jobs), the AI recruiter for interview-ready candidates. The same jobs API is open to developers, so you can [run a list of your own](#run-your-own-list).
 
 <!-- BEGIN:summary -->
-**Last updated:** December 31, 2026 · **314** open roles · **314** added in the latest update · **302** companies · **42** countries
+**Last updated:** December 31, 2026 · **378** open roles · **378** added in the latest update · **359** companies · **45** countries
 <!-- END:summary -->
 
 [Browse by category](#browse-by-category) · [Latest roles](#latest-roles) · [How it works](#how-it-works) · [Use the data](#use-the-data) · [Run your own list](#run-your-own-list) · [More from Metix AI](#more-from-metix-ai)
@@ -23,14 +23,14 @@ Job data by [Metix AI](https://metix.ai/?utm_source=github&utm_medium=readme&utm
 <!-- BEGIN:categories -->
 | Category | Open roles | Added in latest update | New postings seen (2 days) |
 | --- | ---: | ---: | ---: |
-| [HR Leadership](jobs/hr-leadership.md) | 42 | 42 | 113 |
-| [Recruiting and Talent Acquisition](jobs/recruiting.md) | 42 | 42 | 1,078 |
-| [HR Business Partners](jobs/hr-business-partners.md) | 37 | 37 | 280 |
-| [People Operations and HRIS](jobs/people-operations.md) | 36 | 36 | 307 |
-| [Compensation, Benefits and Payroll](jobs/compensation-benefits.md) | 39 | 39 | 988 |
-| [Learning and Development](jobs/learning-development.md) | 41 | 41 | 371 |
-| [Employee Relations and Experience](jobs/employee-relations.md) | 41 | 41 | 173 |
-| [HR Generalists and Managers](jobs/hr-generalists.md) | 36 | 36 | 900 |
+| [HR Leadership](jobs/hr-leadership.md) | 49 | 49 | 113 |
+| [Recruiting and Talent Acquisition](jobs/recruiting.md) | 51 | 51 | 1,078 |
+| [HR Business Partners](jobs/hr-business-partners.md) | 47 | 47 | 280 |
+| [People Operations and HRIS](jobs/people-operations.md) | 46 | 46 | 307 |
+| [Compensation, Benefits and Payroll](jobs/compensation-benefits.md) | 45 | 45 | 988 |
+| [Learning and Development](jobs/learning-development.md) | 49 | 49 | 371 |
+| [Employee Relations and Experience](jobs/employee-relations.md) | 48 | 48 | 173 |
+| [HR Generalists and Managers](jobs/hr-generalists.md) | 43 | 43 | 900 |
 <!-- END:categories -->
 
 "New postings seen" is the number of postings the source matched for that category in the search window. The list keeps a sample of them, chosen as described in [How it works](#how-it-works).
@@ -46,29 +46,29 @@ The newest roles in each category. Open a category page for the full list.
 | --- | --- | --- | --- | --- |
 | [Vice President, Human Resources - South America](https://www.linkedin.com/jobs/view/vice-president-human-resources-south-america-at-ball-corporation-4500022562) | Ball Corporation | São José dos Campos, São Paulo, Brazil | Full-time | Dec 30 |
 | [Chief People Officer](https://www.linkedin.com/jobs/view/chief-people-officer-at-cfs-4497459729)<br><sub>$200k-$220k/yr</sub> | CFS | Fort Wayne, Indiana, United States | Full-time | Dec 30 |
-| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-encompass-health-4499450443)<br><sub>$90k-$110k/yr</sub> | Encompass Health | Middletown, Delaware, United States | Full-time | Dec 30 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-encompass-health-4499450443)<br><sub>$90k-$110k/yr</sub> | Encompass Health | Middletown, Delaware, United States <sub>+2 more</sub> | Full-time | Dec 30 |
 | [Vice President, Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-excelitas-technologies-corp-4489266666) | Excelitas Technologies Corp. | Pittsburgh, Pennsylvania, United States | Full-time | Dec 30 |
 | [Chief Human Resources Officer](https://www.linkedin.com/jobs/view/chief-human-resources-officer-at-health-first-4506868049) | Health First | Melbourne, Florida, United States | Full-time | Dec 30 |
 | [Director of People and Culture (HR)](https://www.linkedin.com/jobs/view/director-of-people-and-culture-hr-at-middleby-coffee-4389840818) | Middleby Coffee | Renton, Washington, United States | Full-time | Dec 30 |
 | [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-saint-gobain-north-america-4500077225) | Saint-Gobain North America | Malvern, Pennsylvania, United States | Full-time | Dec 30 |
 | [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-capstoneone-search-4505586589)<br><sub>$175k-$200k/yr</sub> | CapstoneONE Search | Grand Rapids, United States | Full-time | Dec 29 |
 
-[See all 42 roles in HR Leadership](jobs/hr-leadership.md)
+[See all 49 roles in HR Leadership](jobs/hr-leadership.md)
 
 ### Recruiting and Talent Acquisition
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Talent Acquisition Partner, Tech](https://www.linkedin.com/jobs/view/talent-acquisition-partner-tech-at-airwallex-4497954362) | Airwallex | Shanghai, China | Full-time | Dec 30 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-cogency-global-inc-4502671676)<br><sub>$85k-$100k/yr</sub> | Cogency Global Inc. | Charleston County, South Carolina, United States | Full-time | Dec 30 |
+| [Talent Acquisition Partner, DPS](https://www.linkedin.com/jobs/view/talent-acquisition-partner-dps-at-danfoss-4483546925) | Danfoss | Ville-la-Grand, Auvergne-Rhône-Alpes, France | Full-time | Dec 30 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-day-zimmermann-4490931062) | Day &amp; Zimmermann | United States | Full-time | Dec 30 |
+| [Sr Talent Acquisition Partner](https://www.linkedin.com/jobs/view/sr-talent-acquisition-partner-at-generac-4490285810) | Generac | Sussex, Wisconsin, United States | Full-time | Dec 30 |
+| [Senior Talent Acquisition Partner](https://www.linkedin.com/jobs/view/senior-talent-acquisition-partner-at-jfrog-4499022391) | JFrog | Atlanta, Georgia, United States <sub>+1 more</sub> | Full-time | Dec 30 |
+| [Talent Acquisition Partner, Revenue](https://www.linkedin.com/jobs/view/talent-acquisition-partner-revenue-at-stronghouse-4507543002) | Stronghouse | Addison, Texas, United States | Full-time | Dec 30 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-afry-4499252024) | AFRY | Vantaa, Uusimaa, Finland | Full-time | Dec 29 |
-| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-elanco-4500364053) | Elanco | Indianapolis, Indiana, United States | Full-time | Dec 29 |
-| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-fluidstack-4429633303)<br><sub>$157k-$209k/yr</sub> | Fluidstack | New York, United States <sub>+1 more</sub> | Full-time | Dec 29 |
-| [Talent Acquisition Sourcer](https://www.linkedin.com/jobs/view/talent-acquisition-sourcer-at-iss-facility-services-belgium-luxembourg-4496133593) | ISS Facility Services Belgium &amp; Luxembourg | Flemish Brabant, Belgium | Full-time | Dec 29 |
-| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-johnson-controls-4445039152) | Johnson Controls | Sydney, New South Wales, Australia | Full-time | Dec 29 |
-| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-manpowergroup-talent-solutions-4505599083) | ManpowerGroup Talent Solutions | Warsaw, Poland | Full-time | Dec 29 |
 
-[See all 42 roles in Recruiting and Talent Acquisition](jobs/recruiting.md)
+[See all 51 roles in Recruiting and Talent Acquisition](jobs/recruiting.md)
 
 ### HR Business Partners
 
@@ -78,27 +78,27 @@ The newest roles in each category. Open a category page for the full list.
 | [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-believe-4499311887) | Believe | Paris, Île-de-France, France | Full-time | Dec 30 |
 | [Human Resources Business Partner (HRBP)](https://www.linkedin.com/jobs/view/human-resources-business-partner-hrbp-at-cirtec-medical-4500200500) | Cirtec Medical | Brooklyn Park, Minnesota, United States | Full-time | Dec 30 |
 | [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-clio-4499014087) | Clio | Calgary, Alberta, Canada <sub>+1 more</sub> | Full-time | Dec 30 |
+| [People &amp; Culture Business Partner \| Hotel Free West](https://www.linkedin.com/jobs/view/people-culture-business-partner-hotel-free-west-at-columbia-hospitality-4492851104) | Columbia Hospitality | Big Sky, Montana, United States | Full-time | Dec 30 |
+| [Human Resources Business Partner](https://www.linkedin.com/jobs/view/human-resources-business-partner-at-derby-city-gaming-hotel-4483245308) | Derby City Gaming &amp; Hotel | Louisville, Kentucky, United States | Full-time | Dec 30 |
+| [People Business Partner - Prime 100](https://www.linkedin.com/jobs/view/people-business-partner-prime-100-at-hill-s-pet-nutrition-4497431245) | Hill's Pet Nutrition | Melbourne, Victoria, Australia | Full-time | Dec 30 |
 | [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-lyft-4499485034) | Lyft | Toronto, Ontario, Canada | Full-time | Dec 30 |
-| [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-pib-group-4505184733) | PIB Group | London, England, United Kingdom | Full-time | Dec 30 |
-| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-picnic-technologies-4499877002) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
-| [People Business Partner - Tech](https://www.linkedin.com/jobs/view/people-business-partner-tech-at-picnic-technologies-4499870136) | Picnic Technologies | Amsterdam, North Holland, Netherlands | Full-time | Dec 30 |
 
-[See all 37 roles in HR Business Partners](jobs/hr-business-partners.md)
+[See all 47 roles in HR Business Partners](jobs/hr-business-partners.md)
 
 ### People Operations and HRIS
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
 | [HR Operations Analyst](https://www.linkedin.com/jobs/view/hr-operations-analyst-at-amh-4499421436) | AMH | Las Vegas, Nevada, United States | Full-time | Dec 30 |
+| [Senior Manager, People Analytics](https://www.linkedin.com/jobs/view/senior-manager-people-analytics-at-astranis-space-technologies-4497904149) | Astranis Space Technologies | San Francisco, California, United States | Full-time | Dec 30 |
+| [Senior Manager Human Resources Operations](https://www.linkedin.com/jobs/view/senior-manager-human-resources-operations-at-central-states-funds-teamcare-4507081197)<br><sub>$120k-$145k/yr</sub> | Central States Funds/TeamCare | Chicago, Illinois, United States | Full-time | Dec 30 |
 | [Human Resources Generalist (HR Operations &amp; SSC)](https://www.linkedin.com/jobs/view/human-resources-generalist-hr-operations-ssc-at-contemporary-amperex-technology-usa-inc-4498225339)<br><sub>$90k-$170k/yr</sub> | Contemporary Amperex Technology USA Inc | Auburn Hills, Michigan, United States | Full-time | Dec 30 |
 | [HR Information Systems Analyst](https://www.linkedin.com/jobs/view/hr-information-systems-analyst-at-davie-4416872159) | Davie | Lévis, Quebec, Canada | Full-time | Dec 30 |
 | [HR Associate, People Operations &amp; Talent Acquisition](https://www.linkedin.com/jobs/view/hr-associate-people-operations-talent-acquisition-at-hoyoverse-4490299442) | HoYoverse | Singapore | Full-time | Dec 30 |
+| [Analista de People Analytics](https://www.linkedin.com/jobs/view/analista-de-people-analytics-at-j-t-express-brasil-4499400457) | J&amp;T Express Brasil | Blumenau, Santa Catarina, Brazil | Full-time | Dec 30 |
 | [HR Operations &amp; HRIS Specialist](https://www.linkedin.com/jobs/view/hr-operations-hris-specialist-at-jobifly-4507510425) | Jobifly | Medellín, Antioquia, Colombia | Full-time | Dec 30 |
-| [People HR Operations Specialist](https://www.linkedin.com/jobs/view/people-hr-operations-specialist-at-man-group-4483561741) | Man Group | Sofia, Sofia City, Bulgaria | Full-time | Dec 30 |
-| [Manager, HRIS, Compliance &amp; People Analytics](https://www.linkedin.com/jobs/view/manager-hris-compliance-people-analytics-at-saatva-4504150740) | Saatva | New York, United States | Full-time | Dec 30 |
-| [Human Resources Operations Manager](https://www.linkedin.com/jobs/view/human-resources-operations-manager-at-saint-gobain-4500013025) | Saint-Gobain | Moundsville, West Virginia, United States | Full-time | Dec 30 |
 
-[See all 36 roles in People Operations and HRIS](jobs/people-operations.md)
+[See all 46 roles in People Operations and HRIS](jobs/people-operations.md)
 
 ### Compensation, Benefits and Payroll
 
@@ -111,39 +111,39 @@ The newest roles in each category. Open a category page for the full list.
 | [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-epiroc-4483246025) | Epiroc | Mississauga, Ontario, Canada | Full-time | Dec 30 |
 | [Manager, Total Rewards](https://www.linkedin.com/jobs/view/manager-total-rewards-at-ford-motor-company-4490193421) | Ford Motor Company | Dearborn, Michigan, United States | Full-time | Dec 30 |
 | [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-forj-medical-4503794411) | Forj Medical | Saint Paul, Minnesota, United States | Full-time | Dec 30 |
-| [Total Rewards Portfolio Manager](https://www.linkedin.com/jobs/view/total-rewards-portfolio-manager-at-kenvue-4498642601) | Kenvue | Bogota, Capital District, Colombia <sub>+1 more</sub> | Full-time | Dec 30 |
+| [Total Rewards Portfolio Manager](https://www.linkedin.com/jobs/view/total-rewards-portfolio-manager-at-kenvue-4498642601) | Kenvue | Bogota, Capital District, Colombia <sub>+2 more</sub> | Full-time | Dec 30 |
 
-[See all 39 roles in Compensation, Benefits and Payroll](jobs/compensation-benefits.md)
+[See all 45 roles in Compensation, Benefits and Payroll](jobs/compensation-benefits.md)
 
 ### Learning and Development
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
 | [Technical Learning and Development Specialist](https://www.linkedin.com/jobs/view/technical-learning-and-development-specialist-at-allegro-microsystems-4479815276) | Allegro MicroSystems | Philippines | Full-time | Dec 30 |
+| [Sr Manager Leadership &amp; Talent Development](https://www.linkedin.com/jobs/view/sr-manager-leadership-talent-development-at-applicantz-4507504071)<br><sub>CA$65-CA$75/hr</sub> | Applicantz | Toronto, Ontario, Canada | Contract | Dec 30 |
 | [VA Learning and Development Specialist](https://www.linkedin.com/jobs/view/va-learning-and-development-specialist-at-chimes-4490111381) | Chimes | Fairfax, Virginia, United States | Full-time | Dec 30 |
 | [Learning and Development Specialist – Trainer](https://www.linkedin.com/jobs/view/learning-and-development-specialist-%E2%80%93-trainer-at-conduent-4507357276)<br><sub>$22/hr</sub> | Conduent | Marion, Indiana, United States | Full-time | Dec 30 |
 | [Learning and Development Specialist](https://www.linkedin.com/jobs/view/learning-and-development-specialist-at-fintech-4500078789) | Fintech | Tampa, Florida, United States | Full-time | Dec 30 |
 | [Senior Manager, Learning and Development](https://www.linkedin.com/jobs/view/senior-manager-learning-and-development-at-flamingo-4497469432) | Flamingo | New York, United States | Full-time | Dec 30 |
+| [Learning and Capability Development Manager - Marketing](https://www.linkedin.com/jobs/view/learning-and-capability-development-manager-marketing-at-google-operations-center-4483618976) | Google Operations Center | Mexico City, Mexico | Full-time | Dec 30 |
 | [Senior Manager, Learning and Development](https://www.linkedin.com/jobs/view/senior-manager-learning-and-development-at-harry-s-4499008620) | Harry's | New York, United States | Full-time | Dec 30 |
-| [Senior Manager, Learning and Development](https://www.linkedin.com/jobs/view/senior-manager-learning-and-development-at-lume-deodorant-4500007650) | Lume Deodorant | New York, United States | Full-time | Dec 30 |
-| [Manager, Capability Development and Learning](https://www.linkedin.com/jobs/view/manager-capability-development-and-learning-at-pemco-4474963311) | PEMCO | Seattle, Washington, United States | Full-time | Dec 30 |
 
-[See all 41 roles in Learning and Development](jobs/learning-development.md)
+[See all 49 roles in Learning and Development](jobs/learning-development.md)
 
 ### Employee Relations and Experience
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-amalgamated-bank-4498242889)<br><sub>$150k-$160k/yr</sub> | Amalgamated Bank | New York, United States | Full-time | Dec 30 |
 | [Employee Relations Partner](https://www.linkedin.com/jobs/view/employee-relations-partner-at-cls-health-4507314113) | CLS Health | Webster, Texas, United States | Full-time | Dec 30 |
 | [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-grant-thornton-uk-4497453938) | Grant Thornton UK | Leeds, England, United Kingdom <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Director, Employee and Labor Relations](https://www.linkedin.com/jobs/view/director-employee-and-labor-relations-at-healthpartners-4507533603) | HealthPartners | Saint Paul, Minnesota, United States | Full-time | Dec 30 |
 | [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-james-andrews-recruitment-solutions-ltd-4499128829)<br><sub>£50k-£60k/yr</sub> | James Andrews Recruitment Solutions Ltd | Nottinghamshire, England, United Kingdom | Full-time | Dec 30 |
 | [Employee Relations Specialist](https://www.linkedin.com/jobs/view/employee-relations-specialist-at-kforce-inc-4500018677)<br><sub>$85k-$90k/yr</sub> | Kforce Inc | St Louis, Missouri, United States | Full-time | Dec 30 |
+| [Labor Relations Leader](https://www.linkedin.com/jobs/view/labor-relations-leader-at-liberty-4496873089) | Liberty | Londonderry, New Hampshire, United States | Full-time | Dec 30 |
 | [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-markel-4496829066) | Markel | Richmond, Virginia, United States | Full-time | Dec 30 |
-| [Global Employee Experience &amp; Engagement Practice Leader](https://www.linkedin.com/jobs/view/global-employee-experience-engagement-practice-leader-at-marsh-4491554293) | Marsh | New York, United States | Full-time | Dec 30 |
-| [Labor Relations Analyst](https://www.linkedin.com/jobs/view/labor-relations-analyst-at-michels-corporation-4490698928) | Michels Corporation | Lomira, Wisconsin, United States | Full-time | Dec 30 |
 
-[See all 41 roles in Employee Relations and Experience](jobs/employee-relations.md)
+[See all 48 roles in Employee Relations and Experience](jobs/employee-relations.md)
 
 ### HR Generalists and Managers
 
@@ -151,14 +151,14 @@ The newest roles in each category. Open a category page for the full list.
 | --- | --- | --- | --- | --- |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-dreyer-s-grand-ice-cream-4491629078)<br><sub>$67k-$85k/yr</sub> | Dreyer's Grand Ice Cream | Laurel, Maryland, United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-green-key-resources-4507522007)<br><sub>$100k-$115k/yr</sub> | Green Key Resources | New York, United States | Full-time | Dec 30 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-hercules-crane-lifting-supplies-4506663012) | Hercules Crane &amp; Lifting Supplies | Dartmouth, Nova Scotia, Canada | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-horizon-health-corporation-4498249301) | Horizon Health Corporation | Lewisville, Texas, United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-idaho-housing-and-finance-association-4507094062) | Idaho Housing and Finance Association | Boise, Idaho, United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-joss-search-4496547847) | Joss Search | New York, United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-landrum-hr-solution-4507510197) | Landrum HR Solution | United States | Full-time | Dec 30 |
-| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-odyssey-information-services-4501482849) | Odyssey Information Services | Seminole, Oklahoma, United States | Full-time | Dec 30 |
-| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-securitas-security-services-usa-inc-4488247888) | Securitas Security Services USA, Inc. | Virginia Beach, Virginia, United States | Full-time | Dec 30 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-neighborhood-legal-services-inc-of-western-new-york-4490139260)<br><sub>$55k-$70k/yr</sub> | Neighborhood Legal Services, Inc. of Western New York | Buffalo, New York, United States | Full-time | Dec 30 |
 
-[See all 36 roles in HR Generalists and Managers](jobs/hr-generalists.md)
+[See all 43 roles in HR Generalists and Managers](jobs/hr-generalists.md)
 <!-- END:latest -->
 
 ## How it works
