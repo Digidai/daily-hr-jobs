@@ -2,7 +2,7 @@
 
 Open HR jobs in this category: 36. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -42,3 +42,5 @@ Open HR jobs in this category: 36. Newest first. Updated December 31, 2026.
 | [Director, HRIS and People Analytics](https://www.linkedin.com/jobs/view/director-hris-and-people-analytics-at-avnet-4497848480) | Avnet | Tempe, Arizona, United States | Full-time | Dec 24 |
 | [Human Resources People Operations Coordinator (On-Site: Marion, IN)](https://www.linkedin.com/jobs/view/human-resources-people-operations-coordinator-on-site-marion-in-at-maximus-4506103716) | Maximus | Marion, Indiana, United States | Full-time | Dec 24 |
 | [HR Manager – Hiring &amp; People Operations](https://www.linkedin.com/jobs/view/hr-manager-%E2%80%93-hiring-people-operations-at-prodigy-vista-4504602278) | Prodigy Vista | Mohali, India | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs).</sub>

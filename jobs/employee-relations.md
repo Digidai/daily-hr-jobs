@@ -2,7 +2,7 @@
 
 Open HR jobs in this category: 41. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -47,3 +47,5 @@ Open HR jobs in this category: 41. Newest first. Updated December 31, 2026.
 | [Director, Labor Relations (University Administration-Employee and Labor Relations)](https://www.linkedin.com/jobs/view/director-labor-relations-university-administration-employee-and-labor-relations-at-the-johns-hopkins-university-4505997975) | The Johns Hopkins University | Baltimore, Maryland, United States | Full-time | Dec 24 |
 | [Senior Director, Labor &amp; Employee Relations](https://www.linkedin.com/jobs/view/senior-director-labor-employee-relations-at-the-new-york-racing-association-4503829826) | The New York Racing Association | Garden City, New York, United States | Full-time | Dec 24 |
 | [Associate Director of Diversity and Inclusion](https://www.linkedin.com/jobs/view/associate-director-of-diversity-and-inclusion-at-university-of-chicago-4504938236)<br><sub>$90k-$110k/yr</sub> | University of Chicago | Chicago, Illinois, United States | Other | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs).</sub>

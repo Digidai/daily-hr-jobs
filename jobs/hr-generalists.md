@@ -2,7 +2,7 @@
 
 Open HR jobs in this category: 36. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -42,3 +42,5 @@ Open HR jobs in this category: 36. Newest first. Updated December 31, 2026.
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-nsus-group-4504906007)<br><sub>€41k-€45k/yr</sub> | NSUS Group | Dublin, Ireland | Full-time | Dec 24 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-the-nagler-group-4497832759) | The Nagler Group | Chelmsford, Massachusetts, United States | Temporary | Dec 24 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-university-of-missouri-kansas-city-4497102013) | University of Missouri-Kansas City | Kansas City, Missouri, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs).</sub>

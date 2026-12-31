@@ -2,7 +2,7 @@
 
 Open HR jobs in this category: 39. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -45,3 +45,5 @@ Open HR jobs in this category: 39. Newest first. Updated December 31, 2026.
 | [Total Rewards - Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-promaynov-advisory-services-pvt-ltd-4506113617) | Promaynov Advisory Services Pvt. Ltd | Mumbai, India | Full-time | Dec 24 |
 | [Total Rewards Lead](https://www.linkedin.com/jobs/view/total-rewards-lead-at-ridgeline-4487847055) | Ridgeline | Reno, Nevada, United States <sub>+1 more</sub> | Full-time | Dec 24 |
 | [Total Rewards Director](https://www.linkedin.com/jobs/view/total-rewards-director-at-wallick-4503294484) | Wallick | New Albany, Ohio, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs).</sub>

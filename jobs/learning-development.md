@@ -2,7 +2,7 @@
 
 Open HR jobs in this category: 41. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -47,3 +47,5 @@ Open HR jobs in this category: 41. Newest first. Updated December 31, 2026.
 | [Learning and Development Executive](https://www.linkedin.com/jobs/view/learning-and-development-executive-at-rooftop-energy-4504951984) | Rooftop Energy | Damansara, Selangor, Malaysia | Full-time | Dec 24 |
 | [Learning and Development Manager](https://www.linkedin.com/jobs/view/learning-and-development-manager-at-us-modules-4498101539) | US Modules | College Station, Texas, United States | Full-time | Dec 24 |
 | [Learning and Development Manager](https://www.linkedin.com/jobs/view/learning-and-development-manager-at-vivie-4503885417) | Vivie | Alexandria, Minnesota, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs).</sub>

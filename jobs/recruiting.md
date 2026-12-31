@@ -2,7 +2,7 @@
 
 Open HR jobs in this category: 42. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -48,3 +48,5 @@ Open HR jobs in this category: 42. Newest first. Updated December 31, 2026.
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-jingdong-logistics-4504972873) | JINGDONG Logistics | Kuala Lumpur, Malaysia | Full-time | Dec 24 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-preacta-4504639328) | Preacta | Melbourne, Victoria, Australia | Full-time | Dec 24 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-trelleborg-sealing-solutions-4504917253) | Trelleborg Sealing Solutions | Fort Wayne, Indiana, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs).</sub>

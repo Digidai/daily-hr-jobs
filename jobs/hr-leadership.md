@@ -2,7 +2,7 @@
 
 Open HR jobs in this category: 42. Newest first. Updated December 31, 2026.
 
-[Back to the full list](../README.md)
+[Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
@@ -48,3 +48,5 @@ Open HR jobs in this category: 42. Newest first. Updated December 31, 2026.
 | [Head of People &amp; Organisation / Head of HR (w/m/div)](https://www.linkedin.com/jobs/view/head-of-people-organisation-head-of-hr-w-m-div-at-sparda-bank-berlin-eg-4503858459) | Sparda-Bank Berlin eG | Berlin, Germany | Full-time | Dec 24 |
 | [Chief Human Resources Officer (876C)](https://www.linkedin.com/jobs/view/chief-human-resources-officer-876c-at-superior-court-of-california-county-of-san-francisco-4503856139) | Superior Court of California, County of San Francisco | San Francisco, California, United States | Full-time | Dec 24 |
 | [Vice President Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-synergy-search-4505994390)<br><sub>$175k-$200k/yr</sub> | Synergy Search | Nashville, Tennessee, United States | Full-time | Dec 24 |
+
+<sub>Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs), the AI recruiter for interview-ready candidates. Build a list like this one with the [Metix AI API](https://platform.metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs).</sub>

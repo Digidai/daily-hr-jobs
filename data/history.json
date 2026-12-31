@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "topic": "Daily HR Jobs",
+  "source": "Metix AI (https://metix.ai)",
+  "days": [
+    {
+      "date": "2026-12-31",
+      "open_roles": 314,
+      "added": 314,
+      "companies": 302,
+      "countries": 42,
+      "lookback_days": 2,
+      "categories": {
+        "hr-leadership": {
+          "open_roles": 42,
+          "added": 42,
+          "market_postings": 113
+        },
+        "recruiting": {
+          "open_roles": 42,
+          "added": 42,
+          "market_postings": 1078
+        },
+        "hr-business-partners": {
+          "open_roles": 37,
+          "added": 37,
+          "market_postings": 280
+        },
+        "people-operations": {
+          "open_roles": 36,
+          "added": 36,
+          "market_postings": 307
+        },
+        "compensation-benefits": {
+          "open_roles": 39,
+          "added": 39,
+          "market_postings": 988
+        },
+        "learning-development": {
+          "open_roles": 41,
+          "added": 41,
+          "market_postings": 371
+        },
+        "employee-relations": {
+          "open_roles": 41,
+          "added": 41,
+          "market_postings": 173
+        },
+        "hr-generalists": {
+          "open_roles": 36,
+          "added": 36,
+          "market_postings": 900
+        }
+      }
+    }
+  ]
+}
