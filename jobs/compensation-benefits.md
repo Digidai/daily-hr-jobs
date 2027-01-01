@@ -1,11 +1,19 @@
 # Compensation, Benefits and Payroll
 
-Open HR jobs in this category: 45. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 53. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Total Rewards Expert](https://www.linkedin.com/jobs/view/total-rewards-expert-at-deloitte-4497973071) | Deloitte | Bucharest, Romania | Full-time | Dec 31 |
+| [Associate, Total Rewards](https://www.linkedin.com/jobs/view/associate-total-rewards-at-hyundai-motor-company-4491888075) | Hyundai Motor Company | Fountain Valley, California, United States | Full-time | Dec 31 |
+| [Manager, Total Rewards](https://www.linkedin.com/jobs/view/manager-total-rewards-at-jonah-energy-4500610057) | Jonah Energy | Denver, Colorado, United States | Full-time | Dec 31 |
+| [Director, Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-openloop-4483831179) | OpenLoop | United States | Full-time | Dec 31 |
+| [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-circles-4491480493) | Circles | Singapore | Full-time | Dec 30 |
+| [Sr Compensation Specialist (Total Rewards)](https://www.linkedin.com/jobs/view/sr-compensation-specialist-total-rewards-at-honeywell-aerospace-4507304240) | Honeywell Aerospace | San Luis Potosí, Mexico | Full-time | Dec 30 |
+| [Analyst, Benefits &amp; Total Rewards](https://www.linkedin.com/jobs/view/analyst-benefits-total-rewards-at-rag-bone-4497570306) | rag &amp; bone | New York, United States | Full-time | Dec 30 |
+| [Director Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-teachers-federal-credit-union-4397960216) | Teachers Federal Credit Union | Tampa, Florida, United States | Full-time | Dec 30 |
 | [Total Rewards Analyst](https://www.linkedin.com/jobs/view/total-rewards-analyst-at-accenture-in-india-4491703024) | Accenture in India | Bengaluru, Karnataka, India | Full-time | Dec 30 |
 | [Senior Total Rewards Partner](https://www.linkedin.com/jobs/view/senior-total-rewards-partner-at-airwallex-4490880486) | Airwallex | London, England, United Kingdom | Full-time | Dec 30 |
 | [Specialist Total Rewards](https://www.linkedin.com/jobs/view/specialist-total-rewards-at-audemars-piguet-4498487803) | Audemars Piguet | Le Brassus, Vaud, Switzerland | Full-time | Dec 30 |

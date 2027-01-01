@@ -1,11 +1,18 @@
 # HR Generalists and Managers
 
-Open HR jobs in this category: 43. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 50. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-cooperdouglas-4506564721)<br><sub>$90k-$115k/yr</sub> | CooperDouglas | East Los Angeles, California, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-dole-packaged-foods-4506538765) | Dole Packaged Foods | McDonough, Georgia, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-haystack-4506525823) | Haystack | United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-miter-brands-4492120743) | MITER Brands | Phoenix, Arizona, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-humani-hr-4496756265)<br><sub>$70k-$85k/yr</sub> | Humani HR | Nashville, Tennessee, United States | Full-time | Dec 30 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-national-church-residences-4480090002) | National Church Residences | Columbus, Ohio, United States | Full-time | Dec 30 |
+| [Human Resources (HR) Generalist](https://www.linkedin.com/jobs/view/human-resources-hr-generalist-at-southern-healthcare-management-4507099730) | Southern HealthCare Management | Stuart, Florida, United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-dreyer-s-grand-ice-cream-4491629078)<br><sub>$67k-$85k/yr</sub> | Dreyer's Grand Ice Cream | Laurel, Maryland, United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-green-key-resources-4507522007)<br><sub>$100k-$115k/yr</sub> | Green Key Resources | New York, United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-hercules-crane-lifting-supplies-4506663012) | Hercules Crane &amp; Lifting Supplies | Dartmouth, Nova Scotia, Canada | Full-time | Dec 30 |
@@ -15,7 +22,7 @@ Open HR jobs in this category: 43. Newest first. Updated December 31, 2026.
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-landrum-hr-solution-4507510197) | Landrum HR Solution | United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-neighborhood-legal-services-inc-of-western-new-york-4490139260)<br><sub>$55k-$70k/yr</sub> | Neighborhood Legal Services, Inc. of Western New York | Buffalo, New York, United States | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-odyssey-information-services-4501482849) | Odyssey Information Services | Seminole, Oklahoma, United States | Full-time | Dec 30 |
-| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-securitas-security-services-usa-inc-4488247888) | Securitas Security Services USA, Inc. | Virginia Beach, Virginia, United States | Full-time | Dec 30 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-securitas-security-services-usa-inc-4488247888) | Securitas Security Services USA, Inc. | Virginia Beach, Virginia, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-tate-4491542108) | Tate | Pennsylvania, United States | Full-time | Dec 30 |
 | [human resources generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-accurate-indigenous-managers-advisors-4507028013) | Accurate Indigenous Managers &amp; Advisors | Winnipeg, Manitoba, Canada | Full-time | Dec 29 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-ailo-logistics-4505596905) | AiLO Logistics | Compton, California, United States | Full-time | Dec 29 |
@@ -24,7 +31,7 @@ Open HR jobs in this category: 43. Newest first. Updated December 31, 2026.
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-hitachi-rail-4479384934) | Hitachi Rail | Pearl City, Hawaii, United States | Full-time | Dec 29 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-hruckus-4505016575) | HRUCKUS | Boston, Massachusetts, United States | Full-time | Dec 29 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-imperial-brady-4506828005) | Imperial Brady | East Las Vegas, Nevada, United States | Full-time | Dec 29 |
-| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-leprino-4463528222)<br><sub>$77k-$86k/yr</sub> | Leprino | Fort Morgan, Colorado, United States | Full-time | Dec 29 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-leprino-4463528222)<br><sub>$77k-$86k/yr</sub> | Leprino | Fort Morgan, Colorado, United States <sub>+1 more</sub> | Full-time | Dec 29 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-mackay-4505595543) | MacKay | Butte, Montana, United States | Full-time | Dec 29 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-midwest-express-clinic-4505033002) | Midwest Express Clinic | Chicago, Illinois, United States | Full-time | Dec 29 |
 | [Generalist Human Resources](https://www.linkedin.com/jobs/view/generalist-human-resources-at-nestl%C3%A9-purina-north-america-4506847036) | Nestlé Purina North America | Hartwell, Georgia, United States | Full-time | Dec 29 |

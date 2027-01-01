@@ -1,11 +1,16 @@
 # People Operations and HRIS
 
-Open HR jobs in this category: 46. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 51. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Human Resources Operations Specialist - HR Service Center - Part Time](https://www.linkedin.com/jobs/view/human-resources-operations-specialist-hr-service-center-part-time-at-guthrie-4506552265) | Guthrie | Corning, New York, United States | Part-time | Dec 31 |
+| [HR Systems &amp; Operations Analyst](https://www.linkedin.com/jobs/view/hr-systems-operations-analyst-at-ixl-learning-4490970699) | IXL Learning | San Mateo, California, United States | Full-time | Dec 31 |
+| [HR Systems Analyst – Workday](https://www.linkedin.com/jobs/view/hr-systems-analyst-%E2%80%93-workday-at-ray-thomas-4495439531)<br><sub>$75k-$90k/yr</sub> | Ray Thomas | Tampa, Florida, United States | Full-time | Dec 31 |
+| [HR Operations Analyst - CDMX](https://www.linkedin.com/jobs/view/hr-operations-analyst-cdmx-at-swarovski-4506862857) | SWAROVSKI | Miguel Hidalgo, Mexico City, Mexico | Full-time | Dec 31 |
+| [HR Operations Analyst](https://www.linkedin.com/jobs/view/hr-operations-analyst-at-the-clorox-company-4507058821) | The Clorox Company | Argentina | Full-time | Dec 30 |
 | [HR Operations Analyst](https://www.linkedin.com/jobs/view/hr-operations-analyst-at-amh-4499421436) | AMH | Las Vegas, Nevada, United States | Full-time | Dec 30 |
 | [Senior Manager, People Analytics](https://www.linkedin.com/jobs/view/senior-manager-people-analytics-at-astranis-space-technologies-4497904149) | Astranis Space Technologies | San Francisco, California, United States | Full-time | Dec 30 |
 | [Senior Manager Human Resources Operations](https://www.linkedin.com/jobs/view/senior-manager-human-resources-operations-at-central-states-funds-teamcare-4507081197)<br><sub>$120k-$145k/yr</sub> | Central States Funds/TeamCare | Chicago, Illinois, United States | Full-time | Dec 30 |
@@ -30,7 +35,7 @@ Open HR jobs in this category: 46. Newest first. Updated December 31, 2026.
 | [Group People Analytics &amp; HRIS Manager](https://www.linkedin.com/jobs/view/group-people-analytics-hris-manager-at-lotus-bakeries-4485313679) | Lotus Bakeries | Kaprijke, Flemish Region, Belgium | Full-time | Dec 29 |
 | [AMS Support Analyst, HR Systems](https://www.linkedin.com/jobs/view/ams-support-analyst-hr-systems-at-magna-international-4389959507) | Magna International | Bengaluru, Karnataka, India | Full-time | Dec 29 |
 | [People Analytics](https://www.linkedin.com/jobs/view/people-analytics-at-moove-cars-4504915035)<br><sub>€35k-€38k/yr</sub> | Moove Cars | Madrid, Community of Madrid, Spain | Full-time | Dec 29 |
-| [People Experience Manager (HR Operations)](https://www.linkedin.com/jobs/view/people-experience-manager-hr-operations-at-next-ventures-4504638347) | NEXT Ventures | Kuala Lumpur, Malaysia | Full-time | Dec 29 |
+| [People Experience Manager (HR Operations)](https://www.linkedin.com/jobs/view/people-experience-manager-hr-operations-at-next-ventures-4504638347) | NEXT Ventures | Kuala Lumpur, Malaysia <sub>+1 more</sub> | Full-time | Dec 29 |
 | [HR Systems and Data Analyst](https://www.linkedin.com/jobs/view/hr-systems-and-data-analyst-at-primary-services-4505803182)<br><sub>$32-$40/hr</sub> | Primary Services | Houston, Texas, United States | Contract | Dec 29 |
 | [Human Resources Operations Specialist](https://www.linkedin.com/jobs/view/human-resources-operations-specialist-at-primetrace-4505919072) | Primetrace | Bengaluru, Karnataka, India | Full-time | Dec 29 |
 | [HR Operations Senior Analyst with French](https://www.linkedin.com/jobs/view/hr-operations-senior-analyst-with-french-at-reckitt-4507011239) | Reckitt | Warsaw, Mazowieckie, Poland | Volunteer | Dec 29 |

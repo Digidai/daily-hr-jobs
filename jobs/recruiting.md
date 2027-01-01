@@ -1,11 +1,20 @@
 # Recruiting and Talent Acquisition
 
-Open HR jobs in this category: 51. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 60. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-cerris-4476129070) | Cerris | Overland Park, Kansas, United States | Full-time | Dec 31 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-efficient-computer-4498759247) | Efficient Computer | San Jose, California, United States | Full-time | Dec 31 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-gaylor-electric-inc-4498324827) | Gaylor Electric, Inc. | Fishers, Indiana, United States | Full-time | Dec 31 |
+| [Recruiter (Talent Acquisition Partner)](https://www.linkedin.com/jobs/view/recruiter-talent-acquisition-partner-at-henderson-engineers-4499636559) | Henderson Engineers | Lenexa, Kansas, United States | Full-time | Dec 31 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-qcells-georgia-inc-4483832902) | Qcells Georgia, Inc. | Cartersville, Georgia, United States | Other | Dec 31 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-bgbx-4467273592) | BGBx | Mississauga, Ontario, Canada <sub>+1 more</sub> | Full-time | Dec 30 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-dealhub-ai-4507081578) | DealHub.ai | Holon, Tel Aviv District, Israel | Full-time | Dec 30 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-stefanini-north-america-and-apac-4507092795) | Stefanini North America and APAC | Round Lake, Illinois, United States | Contract | Dec 30 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-tosoh-america-inc-4490123573) | Tosoh America, Inc. | Phoenix, Arizona, United States | Full-time | Dec 30 |
 | [Talent Acquisition Partner, Tech](https://www.linkedin.com/jobs/view/talent-acquisition-partner-tech-at-airwallex-4497954362) | Airwallex | Shanghai, China | Full-time | Dec 30 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-cogency-global-inc-4502671676)<br><sub>$85k-$100k/yr</sub> | Cogency Global Inc. | Charleston County, South Carolina, United States | Full-time | Dec 30 |
 | [Talent Acquisition Partner, DPS](https://www.linkedin.com/jobs/view/talent-acquisition-partner-dps-at-danfoss-4483546925) | Danfoss | Ville-la-Grand, Auvergne-Rhône-Alpes, France | Full-time | Dec 30 |

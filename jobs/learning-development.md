@@ -1,11 +1,19 @@
 # Learning and Development
 
-Open HR jobs in this category: 49. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 57. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [VP, Learning and Development](https://www.linkedin.com/jobs/view/vp-learning-and-development-at-adventhealth-4438672204) | AdventHealth | Altamonte Springs, Florida, United States | Full-time | Dec 31 |
+| [ラーニングコーディネーター, Learning and Talent Development (L&amp;TD)](https://www.linkedin.com/jobs/view/%E3%83%A9%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8D%E3%83%BC%E3%82%BF%E3%83%BC-learning-and-talent-development-l-td-at-amazon-4475844285) | Amazon | Hiratsuka, Kanagawa, Japan | Full-time | Dec 31 |
+| [Learning and Development Facilitator](https://www.linkedin.com/jobs/view/learning-and-development-facilitator-at-archkey-4500200196) | ArchKey | Fenton, Missouri, United States | Full-time | Dec 31 |
+| [Learning and Development Manager](https://www.linkedin.com/jobs/view/learning-and-development-manager-at-haystack-4506531768) | Haystack | United States | Full-time | Dec 31 |
+| [Learning and Development Specialist - L and d](https://www.linkedin.com/jobs/view/learning-and-development-specialist-l-and-d-at-advance-talent-services-4506512255) | Advance Talent Services | Delhi, India <sub>+2 more</sub> | Full-time | Dec 30 |
+| [Learning and Development Officer](https://www.linkedin.com/jobs/view/learning-and-development-officer-at-clayton-davies-4507089867)<br><sub>£55k-£60k/yr</sub> | Clayton Davies | Sheffield, England, United Kingdom | Full-time | Dec 30 |
+| [Learning And Development Executive](https://www.linkedin.com/jobs/view/learning-and-development-executive-at-club21-4506521050) | Club21 | Singapore | Full-time | Dec 30 |
+| [Learning and Development Trainee](https://www.linkedin.com/jobs/view/learning-and-development-trainee-at-rockwool-group-4489781940) | ROCKWOOL Group | Poznań, Wielkopolskie, Poland | Full-time | Dec 30 |
 | [Technical Learning and Development Specialist](https://www.linkedin.com/jobs/view/technical-learning-and-development-specialist-at-allegro-microsystems-4479815276) | Allegro MicroSystems | Philippines | Full-time | Dec 30 |
 | [Sr Manager Leadership &amp; Talent Development](https://www.linkedin.com/jobs/view/sr-manager-leadership-talent-development-at-applicantz-4507504071)<br><sub>CA$65-CA$75/hr</sub> | Applicantz | Toronto, Ontario, Canada | Contract | Dec 30 |
 | [VA Learning and Development Specialist](https://www.linkedin.com/jobs/view/va-learning-and-development-specialist-at-chimes-4490111381) | Chimes | Fairfax, Virginia, United States | Full-time | Dec 30 |

@@ -1,11 +1,15 @@
 # HR Leadership
 
-Open HR jobs in this category: 49. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 53. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Chief Human Resources Officer](https://www.linkedin.com/jobs/view/chief-human-resources-officer-at-frazer-jones-4447693385) | Frazer Jones | Singapore | Full-time | Dec 31 |
+| [Director, Head of People Analytics](https://www.linkedin.com/jobs/view/director-head-of-people-analytics-at-geico-4500630476)<br><sub>$140.4k-$229.6k/yr</sub> | GEICO | New York, United States <sub>+2 more</sub> | Full-time | Dec 31 |
+| [Vice President, Human Resources - Northwest/Oregon Market](https://www.linkedin.com/jobs/view/vice-president-human-resources-northwest-oregon-market-at-kaiser-permanente-4506502422) | Kaiser Permanente | Portland, Oregon, United States | Full-time | Dec 30 |
+| [Vice President for Human Resources and Chief People Officer, UNLV University of Nevada Las Vegas \[R0154901\]](https://www.linkedin.com/jobs/view/vice-president-for-human-resources-and-chief-people-officer-unlv-university-of-nevada-las-vegas-r0154901-at-university-of-nevada-las-vegas-4507313622) | University of Nevada-Las Vegas | Las Vegas, Nevada, United States | Full-time | Dec 30 |
 | [Vice President, Human Resources - South America](https://www.linkedin.com/jobs/view/vice-president-human-resources-south-america-at-ball-corporation-4500022562) | Ball Corporation | São José dos Campos, São Paulo, Brazil | Full-time | Dec 30 |
 | [Chief People Officer](https://www.linkedin.com/jobs/view/chief-people-officer-at-cfs-4497459729)<br><sub>$200k-$220k/yr</sub> | CFS | Fort Wayne, Indiana, United States | Full-time | Dec 30 |
 | [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-encompass-health-4499450443)<br><sub>$90k-$110k/yr</sub> | Encompass Health | Middletown, Delaware, United States <sub>+2 more</sub> | Full-time | Dec 30 |
@@ -33,7 +37,7 @@ Open HR jobs in this category: 49. Newest first. Updated December 31, 2026.
 | [Vice President Human Resources Operations](https://www.linkedin.com/jobs/view/vice-president-human-resources-operations-at-haystack-4505532803) | Haystack | United States | Full-time | Dec 28 |
 | [Vice President, Human Resources &amp; Administration](https://www.linkedin.com/jobs/view/vice-president-human-resources-administration-at-j-b-poindexter-co-4453739047) | J.B. Poindexter &amp; Co | Houston, Texas, United States | Full-time | Dec 28 |
 | [Senior Vice President, Human Resources](https://www.linkedin.com/jobs/view/senior-vice-president-human-resources-at-brooklyn-navy-yard-development-corporation-4482770348) | Brooklyn Navy Yard Development Corporation | Brooklyn, New York, United States | Full-time | Dec 27 |
-| [Vice President Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-hca-healthcare-4466033418) | HCA Healthcare | Asheville, North Carolina, United States <sub>+1 more</sub> | Full-time | Dec 27 |
+| [Vice President Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-hca-healthcare-4466033418) | HCA Healthcare | Asheville, North Carolina, United States <sub>+2 more</sub> | Full-time | Dec 27 |
 | [Vice President of Human Resources](https://www.linkedin.com/jobs/view/vice-president-of-human-resources-at-hca-healthcare-4498210566) | HCA Healthcare | Richmond, Virginia, United States | Full-time | Dec 26 |
 | [Vice President of Human Resources](https://www.linkedin.com/jobs/view/vice-president-of-human-resources-at-hirenexus-4481384157) | hireneXus | Bolingbrook, Illinois, United States | Full-time | Dec 26 |
 | [Assistant to the Sr. Vice President &amp; Chief Human Resources Officer](https://www.linkedin.com/jobs/view/assistant-to-the-sr-vice-president-chief-human-resources-officer-at-ut-health-san-antonio-4495440033) | UT Health San Antonio | San Antonio, Texas, United States | Full-time | Dec 26 |

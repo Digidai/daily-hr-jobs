@@ -1,11 +1,19 @@
 # Employee Relations and Experience
 
-Open HR jobs in this category: 48. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 56. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Labor and Employee Relations Specialist](https://www.linkedin.com/jobs/view/labor-and-employee-relations-specialist-at-danaher-4490818089) | Danaher | Amersham, England, United Kingdom | Full-time | Dec 31 |
+| [Labor Relations and Employee Manager](https://www.linkedin.com/jobs/view/labor-relations-and-employee-manager-at-harvard-resource-solutions-llc-4507045507) | Harvard Resource Solutions LLC | Sterling Heights, Michigan, United States | Full-time | Dec 31 |
+| [Employee/Labor Relations Analyst](https://www.linkedin.com/jobs/view/employee-labor-relations-analyst-at-san-jos%C3%A9-state-university-4484250665) | San José State University | San Jose, California, United States | Full-time | Dec 31 |
+| [People Experience / Employee Engagement Senior Associate](https://www.linkedin.com/jobs/view/people-experience-employee-engagement-senior-associate-at-guidehouse-4491550334) | Guidehouse | McLean, Virginia, United States | Full-time | Dec 30 |
+| [Labor and Employee Relations Manager](https://www.linkedin.com/jobs/view/labor-and-employee-relations-manager-at-harvard-resource-solutions-4506814873)<br><sub>$120k-$140k/yr</sub> | Harvard Resource Solutions | Sterling Heights, Michigan, United States | Full-time | Dec 30 |
+| [Manager, Employee and Labor Relations](https://www.linkedin.com/jobs/view/manager-employee-and-labor-relations-at-prime-healthcare-4506546068)<br><sub>$120k-$140k/yr</sub> | Prime Healthcare | Chicago, Illinois, United States | Full-time | Dec 30 |
+| [Human Resource Employee and Labor Relations Advisor Labor Relations Advisor](https://www.linkedin.com/jobs/view/human-resource-employee-and-labor-relations-advisor-labor-relations-advisor-at-state-of-delaware-4506523901) | State of Delaware | Delaware, United States | Full-time | Dec 30 |
+| [Labor and Employee Relations Specialist](https://www.linkedin.com/jobs/view/labor-and-employee-relations-specialist-at-synthomer-4476192994) | Synthomer | Jefferson, Pennsylvania, United States | Full-time | Dec 30 |
 | [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-amalgamated-bank-4498242889)<br><sub>$150k-$160k/yr</sub> | Amalgamated Bank | New York, United States | Full-time | Dec 30 |
 | [Employee Relations Partner](https://www.linkedin.com/jobs/view/employee-relations-partner-at-cls-health-4507314113) | CLS Health | Webster, Texas, United States | Full-time | Dec 30 |
 | [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-grant-thornton-uk-4497453938) | Grant Thornton UK | Leeds, England, United Kingdom <sub>+1 more</sub> | Full-time | Dec 30 |
@@ -14,7 +22,7 @@ Open HR jobs in this category: 48. Newest first. Updated December 31, 2026.
 | [Employee Relations Specialist](https://www.linkedin.com/jobs/view/employee-relations-specialist-at-kforce-inc-4500018677)<br><sub>$85k-$90k/yr</sub> | Kforce Inc | St Louis, Missouri, United States | Full-time | Dec 30 |
 | [Labor Relations Leader](https://www.linkedin.com/jobs/view/labor-relations-leader-at-liberty-4496873089) | Liberty | Londonderry, New Hampshire, United States | Full-time | Dec 30 |
 | [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-markel-4496829066) | Markel | Richmond, Virginia, United States | Full-time | Dec 30 |
-| [Global Employee Experience &amp; Engagement Practice Leader](https://www.linkedin.com/jobs/view/global-employee-experience-engagement-practice-leader-at-marsh-4491554293) | Marsh | New York, United States | Full-time | Dec 30 |
+| [Global Employee Experience &amp; Engagement Practice Leader](https://www.linkedin.com/jobs/view/global-employee-experience-engagement-practice-leader-at-marsh-4491554293) | Marsh | New York, United States <sub>+1 more</sub> | Full-time | Dec 30 |
 | [Labor Relations Analyst](https://www.linkedin.com/jobs/view/labor-relations-analyst-at-michels-corporation-4490698928) | Michels Corporation | Lomira, Wisconsin, United States | Full-time | Dec 30 |
 | [Employee &amp; Labor Relations Manager (Per Diem)](https://www.linkedin.com/jobs/view/employee-labor-relations-manager-per-diem-at-montefiore-health-system-4507518152) | Montefiore Health System | Bronx, New York, United States | Full-time | Dec 30 |
 | [Brazil Digital Workplace &amp; Employee Technology Experience Director](https://www.linkedin.com/jobs/view/brazil-digital-workplace-employee-technology-experience-director-at-serasa-experian-4500078345) | Serasa Experian | São Paulo, Brazil | Full-time | Dec 30 |

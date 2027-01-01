@@ -1,11 +1,21 @@
 # HR Business Partners
 
-Open HR jobs in this category: 47. Newest first. Updated December 31, 2026.
+Open HR jobs in this category: 57. Newest first. Updated January 1, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [HR Business Partner, People, Experience and Technology (PXT)](https://www.linkedin.com/jobs/view/hr-business-partner-people-experience-and-technology-pxt-at-amazon-4455793421) | Amazon | Cairo, Egypt | Full-time | Dec 31 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-bio-techne-4491581397) | Bio-Techne | Massy, Île-de-France, France | Full-time | Dec 31 |
+| [Sr. People Business Partner](https://www.linkedin.com/jobs/view/sr-people-business-partner-at-engine-4491482855) | Engine | Chicago, Illinois, United States | Full-time | Dec 31 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-maverik-inc-4491440631) | Maverik, Inc. | Salt Lake City, Utah, United States | Full-time | Dec 31 |
+| [Lead People Business Partner](https://www.linkedin.com/jobs/view/lead-people-business-partner-at-monyo-corp-4481810674) | Monyo Corp | Plymouth Meeting, Pennsylvania, United States | Full-time | Dec 31 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-premier-nutrition-the-good-energy-people-4506583194) | Premier Nutrition: The Good Energy People | Emeryville, California, United States | Full-time | Dec 31 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-radiant-4500621897)<br><sub>$99.5k-$162.8k/yr</sub> | Radiant | El Segundo, California, United States | Full-time | Dec 31 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-crunchyroll-4483298607) | Crunchyroll | Tokyo, Japan | Full-time | Dec 30 |
+| [People &amp; Culture Business Partner](https://www.linkedin.com/jobs/view/people-culture-business-partner-at-eddyfi-technologies-4490692423) | Eddyfi Technologies | Quebec City, Canada | Full-time | Dec 30 |
+| [People Business Partner](https://www.linkedin.com/jobs/view/people-business-partner-at-oscilar-4507318474) | Oscilar | United States | Full-time | Dec 30 |
 | [HR - Human Resources Business Partner West](https://www.linkedin.com/jobs/view/hr-human-resources-business-partner-west-at-archwell-health-4499863021) | ArchWell Health | Denver, Colorado, United States <sub>+3 more</sub> | Full-time | Dec 30 |
 | [Senior People Business Partner](https://www.linkedin.com/jobs/view/senior-people-business-partner-at-believe-4499311887) | Believe | Paris, Île-de-France, France | Full-time | Dec 30 |
 | [Human Resources Business Partner (HRBP)](https://www.linkedin.com/jobs/view/human-resources-business-partner-hrbp-at-cirtec-medical-4500200500) | Cirtec Medical | Brooklyn Park, Minnesota, United States | Full-time | Dec 30 |
