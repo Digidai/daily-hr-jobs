@@ -1,11 +1,19 @@
 # Compensation, Benefits and Payroll
 
-Open HR jobs in this category: 53. Newest first. Updated January 1, 2027.
+Open HR jobs in this category: 61. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Director, Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-alkegen-4500492210) | ALKEGEN | Dallas, Texas, United States | Full-time | Dec 31 |
+| [Vice President, Total Rewards](https://www.linkedin.com/jobs/view/vice-president-total-rewards-at-ani-pharmaceuticals-inc-4491599080) | ANI Pharmaceuticals, Inc. | Princeton, New Jersey, United States | Full-time | Dec 31 |
+| [Director of Total Rewards](https://www.linkedin.com/jobs/view/director-of-total-rewards-at-dana-farber-cancer-institute-4455892368) | Dana-Farber Cancer Institute | Brookline, Massachusetts, United States | Full-time | Dec 31 |
+| [Senior Director, Total Rewards](https://www.linkedin.com/jobs/view/senior-director-total-rewards-at-etsy-4461270487) | Etsy | Brooklyn, New York, United States | Full-time | Dec 31 |
+| [Director, Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-justworks-4491593014) | Justworks | New York, United States | Full-time | Dec 31 |
+| [Total Rewards Manager, APAC](https://www.linkedin.com/jobs/view/total-rewards-manager-apac-at-millerknoll-4499386206) | MillerKnoll | Bengaluru, Karnataka, India | Full-time | Dec 31 |
+| [Analyst Total Rewards](https://www.linkedin.com/jobs/view/analyst-total-rewards-at-toro-technology-center-india-4492011867) | Toro Technology Center - India | Pune, Maharashtra, India | Full-time | Dec 31 |
+| [Sr. Total Rewards Analyst](https://www.linkedin.com/jobs/view/sr-total-rewards-analyst-at-vaxcare-4498177717) | VaxCare | Orlando, Florida, United States | Full-time | Dec 31 |
 | [Total Rewards Expert](https://www.linkedin.com/jobs/view/total-rewards-expert-at-deloitte-4497973071) | Deloitte | Bucharest, Romania | Full-time | Dec 31 |
 | [Associate, Total Rewards](https://www.linkedin.com/jobs/view/associate-total-rewards-at-hyundai-motor-company-4491888075) | Hyundai Motor Company | Fountain Valley, California, United States | Full-time | Dec 31 |
 | [Manager, Total Rewards](https://www.linkedin.com/jobs/view/manager-total-rewards-at-jonah-energy-4500610057) | Jonah Energy | Denver, Colorado, United States | Full-time | Dec 31 |
@@ -15,7 +23,7 @@ Open HR jobs in this category: 53. Newest first. Updated January 1, 2027.
 | [Analyst, Benefits &amp; Total Rewards](https://www.linkedin.com/jobs/view/analyst-benefits-total-rewards-at-rag-bone-4497570306) | rag &amp; bone | New York, United States | Full-time | Dec 30 |
 | [Director Total Rewards](https://www.linkedin.com/jobs/view/director-total-rewards-at-teachers-federal-credit-union-4397960216) | Teachers Federal Credit Union | Tampa, Florida, United States | Full-time | Dec 30 |
 | [Total Rewards Analyst](https://www.linkedin.com/jobs/view/total-rewards-analyst-at-accenture-in-india-4491703024) | Accenture in India | Bengaluru, Karnataka, India | Full-time | Dec 30 |
-| [Senior Total Rewards Partner](https://www.linkedin.com/jobs/view/senior-total-rewards-partner-at-airwallex-4490880486) | Airwallex | London, England, United Kingdom | Full-time | Dec 30 |
+| [Senior Total Rewards Partner](https://www.linkedin.com/jobs/view/senior-total-rewards-partner-at-airwallex-4490880486) | Airwallex | London, England, United Kingdom <sub>+2 more</sub> | Full-time | Dec 30 |
 | [Specialist Total Rewards](https://www.linkedin.com/jobs/view/specialist-total-rewards-at-audemars-piguet-4498487803) | Audemars Piguet | Le Brassus, Vaud, Switzerland | Full-time | Dec 30 |
 | [Total Rewards Specialist](https://www.linkedin.com/jobs/view/total-rewards-specialist-at-electrolux-group-4490298578) | Electrolux Group | Kraków, Małopolskie, Poland | Full-time | Dec 30 |
 | [Total Rewards Manager](https://www.linkedin.com/jobs/view/total-rewards-manager-at-epiroc-4483246025) | Epiroc | Mississauga, Ontario, Canada | Full-time | Dec 30 |

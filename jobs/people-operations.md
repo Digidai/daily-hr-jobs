@@ -1,12 +1,20 @@
 # People Operations and HRIS
 
-Open HR jobs in this category: 51. Newest first. Updated January 1, 2027.
+Open HR jobs in this category: 59. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
-| [Human Resources Operations Specialist - HR Service Center - Part Time](https://www.linkedin.com/jobs/view/human-resources-operations-specialist-hr-service-center-part-time-at-guthrie-4506552265) | Guthrie | Corning, New York, United States | Part-time | Dec 31 |
+| [Operations Human Resources Partner, Early Career - 2027](https://www.linkedin.com/jobs/view/operations-human-resources-partner-early-career-2027-at-amazon-4490176003) | Amazon | Leeds, England, United Kingdom <sub>+1 more</sub> | Full-time | Dec 31 |
+| [People Analytics](https://www.linkedin.com/jobs/view/people-analytics-at-bj-s-restaurants-inc-4506586082) | BJ's Restaurants, Inc. | Huntington Beach, California, United States | Full-time | Dec 31 |
+| [Senior HR Systems Analyst (Workday)](https://www.linkedin.com/jobs/view/senior-hr-systems-analyst-workday-at-hd-supply-4507563159) | HD Supply | Atlanta, Georgia, United States | Full-time | Dec 31 |
+| [Global HR Operations &amp; Systems Director](https://www.linkedin.com/jobs/view/global-hr-operations-systems-director-at-madrigal-pharmaceuticals-4492108512) | Madrigal Pharmaceuticals | Waltham, Massachusetts, United States | Full-time | Dec 31 |
+| [Senior Analyst, People Analytics](https://www.linkedin.com/jobs/view/senior-analyst-people-analytics-at-pci-pharma-services-4499396563) | PCI Pharma Services | Philadelphia, Pennsylvania, United States | Full-time | Dec 31 |
+| [Senior Analyst, HR Operations (EMEA Shift)](https://www.linkedin.com/jobs/view/senior-analyst-hr-operations-emea-shift-at-ptc-4500420018) | PTC | Pune, Maharashtra, India | Full-time | Dec 31 |
+| [Human Resources Payroll Operations](https://www.linkedin.com/jobs/view/human-resources-payroll-operations-at-talcott-financial-group-4500618164) | Talcott Financial Group | Hartford, Connecticut, United States | Full-time | Dec 31 |
+| [Director, Total Rewards &amp; Human Resources Operations](https://www.linkedin.com/jobs/view/director-total-rewards-human-resources-operations-at-tucson-electric-power-4484105559) | Tucson Electric Power | Tucson, Arizona, United States | Full-time | Dec 31 |
+| [Human Resources Operations Specialist - HR Service Center - Part Time](https://www.linkedin.com/jobs/view/human-resources-operations-specialist-hr-service-center-part-time-at-guthrie-4506552265) | Guthrie | Corning, New York, United States <sub>+1 more</sub> | Part-time | Dec 31 |
 | [HR Systems &amp; Operations Analyst](https://www.linkedin.com/jobs/view/hr-systems-operations-analyst-at-ixl-learning-4490970699) | IXL Learning | San Mateo, California, United States | Full-time | Dec 31 |
 | [HR Systems Analyst – Workday](https://www.linkedin.com/jobs/view/hr-systems-analyst-%E2%80%93-workday-at-ray-thomas-4495439531)<br><sub>$75k-$90k/yr</sub> | Ray Thomas | Tampa, Florida, United States | Full-time | Dec 31 |
 | [HR Operations Analyst - CDMX](https://www.linkedin.com/jobs/view/hr-operations-analyst-cdmx-at-swarovski-4506862857) | SWAROVSKI | Miguel Hidalgo, Mexico City, Mexico | Full-time | Dec 31 |

@@ -1,11 +1,16 @@
 # Employee Relations and Experience
 
-Open HR jobs in this category: 56. Newest first. Updated January 1, 2027.
+Open HR jobs in this category: 61. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Senior, Human Resources Specialist (Employee &amp; Labor Relations)](https://www.linkedin.com/jobs/view/senior-human-resources-specialist-employee-labor-relations-at-dc-department-of-human-resources-4507556090) | DC Department of Human Resources | Washington, District of Columbia, United States | Full-time | Dec 31 |
+| [Employee Relations Partner](https://www.linkedin.com/jobs/view/employee-relations-partner-at-hudson-river-trading-4491417372) | Hudson River Trading | New York, United States | Full-time | Dec 31 |
+| [Employee Relations Manager](https://www.linkedin.com/jobs/view/employee-relations-manager-at-idex-corporation-4454919267) | IDEX Corporation | Northbrook, Illinois, United States | Full-time | Dec 31 |
+| [Employee Relations Specialist](https://www.linkedin.com/jobs/view/employee-relations-specialist-at-kodiak-construction-recruiting-staffing-4507570079) | KODIAK Construction Recruiting &amp; Staffing | Asheboro, North Carolina, United States | Full-time | Dec 31 |
+| [Senior Program Manager - Workplace Modernization &amp; Employee Experience](https://www.linkedin.com/jobs/view/senior-program-manager-workplace-modernization-employee-experience-at-sandisk-4493618891) | Sandisk | Simpang Ampat, Penang, Malaysia | Full-time | Dec 31 |
 | [Labor and Employee Relations Specialist](https://www.linkedin.com/jobs/view/labor-and-employee-relations-specialist-at-danaher-4490818089) | Danaher | Amersham, England, United Kingdom | Full-time | Dec 31 |
 | [Labor Relations and Employee Manager](https://www.linkedin.com/jobs/view/labor-relations-and-employee-manager-at-harvard-resource-solutions-llc-4507045507) | Harvard Resource Solutions LLC | Sterling Heights, Michigan, United States | Full-time | Dec 31 |
 | [Employee/Labor Relations Analyst](https://www.linkedin.com/jobs/view/employee-labor-relations-analyst-at-san-jos%C3%A9-state-university-4484250665) | San José State University | San Jose, California, United States | Full-time | Dec 31 |

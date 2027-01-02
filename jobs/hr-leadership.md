@@ -1,18 +1,26 @@
 # HR Leadership
 
-Open HR jobs in this category: 53. Newest first. Updated January 1, 2027.
+Open HR jobs in this category: 61. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Vice President, Human Resources, Specialty- GGB Americas](https://www.linkedin.com/jobs/view/vice-president-human-resources-specialty-ggb-americas-at-gallagher-4500611256)<br><sub>$125.5k-$244.5k/yr</sub> | Gallagher | Rolling Meadows, Illinois, United States | Full-time | Dec 31 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-hca-healthcare-4492220514) | HCA Healthcare | El Paso, Texas, United States | Full-time | Dec 31 |
+| [Vice President, Human Resources, Global Technology &amp; Digital](https://www.linkedin.com/jobs/view/vice-president-human-resources-global-technology-digital-at-marriott-international-4487857881) | Marriott International | Bethesda, Maryland, United States | Full-time | Dec 31 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-robert-half-4506542458)<br><sub>CA$110k-CA$130k/yr</sub> | Robert Half | Vancouver, British Columbia, Canada | Full-time | Dec 31 |
+| [Director Human Resources](https://www.linkedin.com/jobs/view/director-human-resources-at-terracon-4507804020) | Terracon | Olathe, Kansas, United States | Full-time | Dec 31 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-vizient-4504957720) | Vizient | Irving, Texas, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-wyndemere-senior-living-4496667097)<br><sub>$110k-$130k/yr</sub> | Wyndemere Senior Living | Wheaton, Illinois, United States | Full-time | Dec 31 |
+| [VP of Human Resources](https://www.linkedin.com/jobs/view/vp-of-human-resources-at-ymca-of-greater-seattle-4504191201) | YMCA of Greater Seattle | Seattle, Washington, United States | Full-time | Dec 31 |
 | [Chief Human Resources Officer](https://www.linkedin.com/jobs/view/chief-human-resources-officer-at-frazer-jones-4447693385) | Frazer Jones | Singapore | Full-time | Dec 31 |
 | [Director, Head of People Analytics](https://www.linkedin.com/jobs/view/director-head-of-people-analytics-at-geico-4500630476)<br><sub>$140.4k-$229.6k/yr</sub> | GEICO | New York, United States <sub>+2 more</sub> | Full-time | Dec 31 |
 | [Vice President, Human Resources - Northwest/Oregon Market](https://www.linkedin.com/jobs/view/vice-president-human-resources-northwest-oregon-market-at-kaiser-permanente-4506502422) | Kaiser Permanente | Portland, Oregon, United States | Full-time | Dec 30 |
 | [Vice President for Human Resources and Chief People Officer, UNLV University of Nevada Las Vegas \[R0154901\]](https://www.linkedin.com/jobs/view/vice-president-for-human-resources-and-chief-people-officer-unlv-university-of-nevada-las-vegas-r0154901-at-university-of-nevada-las-vegas-4507313622) | University of Nevada-Las Vegas | Las Vegas, Nevada, United States | Full-time | Dec 30 |
 | [Vice President, Human Resources - South America](https://www.linkedin.com/jobs/view/vice-president-human-resources-south-america-at-ball-corporation-4500022562) | Ball Corporation | São José dos Campos, São Paulo, Brazil | Full-time | Dec 30 |
 | [Chief People Officer](https://www.linkedin.com/jobs/view/chief-people-officer-at-cfs-4497459729)<br><sub>$200k-$220k/yr</sub> | CFS | Fort Wayne, Indiana, United States | Full-time | Dec 30 |
-| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-encompass-health-4499450443)<br><sub>$90k-$110k/yr</sub> | Encompass Health | Middletown, Delaware, United States <sub>+2 more</sub> | Full-time | Dec 30 |
+| [Human Resources Director](https://www.linkedin.com/jobs/view/human-resources-director-at-encompass-health-4499450443)<br><sub>$90k-$110k/yr</sub> | Encompass Health | Middletown, Delaware, United States <sub>+3 more</sub> | Full-time | Dec 30 |
 | [Vice President, Human Resources](https://www.linkedin.com/jobs/view/vice-president-human-resources-at-excelitas-technologies-corp-4489266666) | Excelitas Technologies Corp. | Pittsburgh, Pennsylvania, United States | Full-time | Dec 30 |
 | [Chief Human Resources Officer](https://www.linkedin.com/jobs/view/chief-human-resources-officer-at-health-first-4506868049) | Health First | Melbourne, Florida, United States | Full-time | Dec 30 |
 | [Director of People and Culture (HR)](https://www.linkedin.com/jobs/view/director-of-people-and-culture-hr-at-middleby-coffee-4389840818) | Middleby Coffee | Renton, Washington, United States | Full-time | Dec 30 |

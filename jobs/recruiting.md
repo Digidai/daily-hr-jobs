@@ -1,11 +1,20 @@
 # Recruiting and Talent Acquisition
 
-Open HR jobs in this category: 60. Newest first. Updated January 1, 2027.
+Open HR jobs in this category: 69. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Talent Acquisition Partner - RETAIL](https://www.linkedin.com/jobs/view/talent-acquisition-partner-retail-at-al-futtaim-4476398388) | Al-Futtaim | Cairo, Egypt | Full-time | Dec 31 |
+| [Talent Acquisition Partner - Contractor](https://www.linkedin.com/jobs/view/talent-acquisition-partner-contractor-at-biospace-4507576221) | BioSpace | United States | Contract | Dec 31 |
+| [Sr Talent Acquisition Partner](https://www.linkedin.com/jobs/view/sr-talent-acquisition-partner-at-cadence-4475420161) | Cadence | Hsinchu City, Taiwan | Full-time | Dec 31 |
+| [Talent Acquisition Sourcer](https://www.linkedin.com/jobs/view/talent-acquisition-sourcer-at-kenan-advantage-group-4491462379) | Kenan Advantage Group | North Canton, Ohio, United States | Full-time | Dec 31 |
+| [Talent Acquisition Business Partner](https://www.linkedin.com/jobs/view/talent-acquisition-business-partner-at-lhh-4506573236)<br><sub>$104.9k-$112k/yr</sub> | LHH | Elizabeth, New Jersey, United States | Full-time | Dec 31 |
+| [Talent Acquisition Partner (Contract)](https://www.linkedin.com/jobs/view/talent-acquisition-partner-contract-at-qcells-georgia-inc-4483217727) | Qcells Georgia, Inc. | Cartersville, Georgia, United States | Other | Dec 31 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-synergetics-4507546200) | Synergetics | Portsmouth, New Hampshire, United States | Full-time | Dec 31 |
+| [Technical Talent Acquisition Partner](https://www.linkedin.com/jobs/view/technical-talent-acquisition-partner-at-tastytrade-4500054601) | tastytrade | New York, United States <sub>+1 more</sub> | Full-time | Dec 31 |
+| [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-the-nagler-group-4507588015)<br><sub>$55/hr</sub> | The Nagler Group | Boston, Massachusetts, United States | Full-time | Dec 31 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-cerris-4476129070) | Cerris | Overland Park, Kansas, United States | Full-time | Dec 31 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-efficient-computer-4498759247) | Efficient Computer | San Jose, California, United States | Full-time | Dec 31 |
 | [Talent Acquisition Partner](https://www.linkedin.com/jobs/view/talent-acquisition-partner-at-gaylor-electric-inc-4498324827) | Gaylor Electric, Inc. | Fishers, Indiana, United States | Full-time | Dec 31 |

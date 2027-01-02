@@ -1,11 +1,21 @@
 # HR Generalists and Managers
 
-Open HR jobs in this category: 50. Newest first. Updated January 1, 2027.
+Open HR jobs in this category: 60. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-advanced-personnel-resources-inc-4506573034) | Advanced Personnel Resources, Inc. | Greensboro, North Carolina, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-alys-beach-4504087545) | Alys Beach | Panama City Beach, Florida, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-experic-4507508305)<br><sub>$60k-$80k/yr</sub> | Experic | Cranbury, New Jersey, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-granules-pharmaceuticals-inc-4491986645) | Granules Pharmaceuticals, Inc. | Chantilly, Virginia, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-ingersoll-rand-4500627546) | Ingersoll Rand | Mocksville, North Carolina, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-lhh-4499386340)<br><sub>$80k-$90k/yr</sub> | LHH | New Jersey, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-mat-holdings-inc-4484077913) | MAT Holdings, Inc. | Jackson, Tennessee, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-milestone-technologies-inc-4498315815) | Milestone Technologies, Inc. | Hubbard, Texas, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-movement-search-delivery-4506558960)<br><sub>$90k-$105k/yr</sub> | Movement Search &amp; Delivery | Toronto, Ohio, United States | Full-time | Dec 31 |
+| [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-westwood-professional-services-4500489805) | Westwood Professional Services | Westminster, Colorado, United States | Full-time | Dec 31 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-cooperdouglas-4506564721)<br><sub>$90k-$115k/yr</sub> | CooperDouglas | East Los Angeles, California, United States | Full-time | Dec 31 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-dole-packaged-foods-4506538765) | Dole Packaged Foods | McDonough, Georgia, United States | Full-time | Dec 31 |
 | [Human Resources Generalist](https://www.linkedin.com/jobs/view/human-resources-generalist-at-haystack-4506525823) | Haystack | United States | Full-time | Dec 31 |

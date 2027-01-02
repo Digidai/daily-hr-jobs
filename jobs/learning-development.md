@@ -1,11 +1,20 @@
 # Learning and Development
 
-Open HR jobs in this category: 57. Newest first. Updated January 1, 2027.
+Open HR jobs in this category: 66. Newest first. Updated January 2, 2027.
 
 [Back to the full list](../README.md) · Job data from [Metix AI](https://metix.ai/?utm_source=github&utm_medium=category&utm_campaign=daily-hr-jobs)
 
 | Role | Company | Location | Type | Posted |
 | --- | --- | --- | --- | --- |
+| [E2E L&amp;TD-Learning Exp Manager, Learning and Talent Development (E2E L&amp;TD)](https://www.linkedin.com/jobs/view/e2e-l-td-learning-exp-manager-learning-and-talent-development-e2e-l-td-at-amazon-4481236465) | Amazon | Nagoya, Aichi, Japan | Full-time | Dec 31 |
+| [Director, Organizational Learning &amp; Development](https://www.linkedin.com/jobs/view/director-organizational-learning-development-at-arrowhead-pharmaceuticals-4491418001) | Arrowhead Pharmaceuticals | Los Angeles, California, United States | Full-time | Dec 31 |
+| [Manager, QA Learning and Development](https://www.linkedin.com/jobs/view/manager-qa-learning-and-development-at-avid-bioservices-4484272480) | Avid Bioservices | Tustin, California, United States | Full-time | Dec 31 |
+| [Director of Learning and Development](https://www.linkedin.com/jobs/view/director-of-learning-and-development-at-brightstar-care-4506579196)<br><sub>$130k-$150k/yr</sub> | BrightStar Care | Texas, United States | Full-time | Dec 31 |
+| [Group Learning and Development Manager](https://www.linkedin.com/jobs/view/group-learning-and-development-manager-at-hiddenwell-4506548214) | Hiddenwell | Moreton-in-Marsh, England, United Kingdom | Full-time | Dec 31 |
+| [Curriculum Lead (Learning and Development)](https://www.linkedin.com/jobs/view/curriculum-lead-learning-and-development-at-kpmg-nederland-4499353058) | KPMG Nederland | Amstelveen, North Holland, Netherlands | Full-time | Dec 31 |
+| [Learning and Development Specialist](https://www.linkedin.com/jobs/view/learning-and-development-specialist-at-north-london-nhs-foundation-trust-4507805289) | North London NHS Foundation Trust | St Ann's, England, United Kingdom | Temporary | Dec 31 |
+| [Learning and Development Programs Developer](https://www.linkedin.com/jobs/view/learning-and-development-programs-developer-at-remote-hunter-4506530938)<br><sub>$60k-$75k/yr</sub> | Remote Hunter | United States | Full-time | Dec 31 |
+| [Talent and Culture Coordinator (Focus Learning &amp; Development) (all genders)](https://www.linkedin.com/jobs/view/talent-and-culture-coordinator-focus-learning-development-all-genders-at-rosewood-vienna-4498984110) | Rosewood Vienna | Vienna, Austria | Full-time | Dec 31 |
 | [VP, Learning and Development](https://www.linkedin.com/jobs/view/vp-learning-and-development-at-adventhealth-4438672204) | AdventHealth | Altamonte Springs, Florida, United States | Full-time | Dec 31 |
 | [ラーニングコーディネーター, Learning and Talent Development (L&amp;TD)](https://www.linkedin.com/jobs/view/%E3%83%A9%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%8D%E3%83%BC%E3%82%BF%E3%83%BC-learning-and-talent-development-l-td-at-amazon-4475844285) | Amazon | Hiratsuka, Kanagawa, Japan | Full-time | Dec 31 |
 | [Learning and Development Facilitator](https://www.linkedin.com/jobs/view/learning-and-development-facilitator-at-archkey-4500200196) | ArchKey | Fenton, Missouri, United States | Full-time | Dec 31 |
